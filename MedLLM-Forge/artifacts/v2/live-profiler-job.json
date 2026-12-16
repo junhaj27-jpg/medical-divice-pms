@@ -1,0 +1,43 @@
+{
+  "id": "798af37a55cd4a789e0c815c1137ac9f",
+  "kind": "profiler",
+  "status": "VERIFIED",
+  "progress": 100,
+  "result": {
+    "status": "VERIFIED",
+    "mode": "measured_cpu_operator_fixture",
+    "operators": [
+      {
+        "name": "forge_matmul_fixture",
+        "cpu_time_us": 2532.7999999999993,
+        "self_cpu_time_us": 1362.0000000000036,
+        "cpu_memory_bytes": 0,
+        "count": 3,
+        "cuda_time_us": null
+      },
+      {
+        "name": "aten::mm",
+        "cpu_time_us": 1170.7999999999956,
+        "self_cpu_time_us": 1166.1000000000058,
+        "cpu_memory_bytes": 196608,
+        "count": 3,
+        "cuda_time_us": null
+      },
+      {
+        "name": "aten::resolve_conj",
+        "cpu_time_us": 4.699999999989814,
+        "self_cpu_time_us": 4.699999999989814,
+        "cpu_memory_bytes": 0,
+        "count": 9,
+        "cuda_time_us": null
+      }
+    ],
+    "trace_path": "artifacts\\profiler\\1669b66ed9304e4a83d6f92da9ff1f66\\trace.json",
+    "baseline_s": 0.0018884000019170344,
+    "profiled_s": 0.0058188000111840665,
+    "profiler_overhead_s": 0.003930400009267032,
+    "cuda": false,
+    "limitations": "CPU operator fixture; no model/kernel/GPU bottleneck conclusion"
+  },
+  "error": null
+}

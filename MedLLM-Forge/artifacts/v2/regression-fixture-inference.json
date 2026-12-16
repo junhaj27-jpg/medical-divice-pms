@@ -1,0 +1,17 @@
+{
+  "status": "VERIFIED",
+  "fixture_notice": "Randomly initialized tiny Qwen2; performance does not represent Qwen2.5-0.5B or medical competence",
+  "events": [
+    "{\"id\": \"chatcmpl-a53c117b41ce4829bc066fcde79153a2\", \"object\": \"chat.completion.chunk\", \"model\": \"artifacts\\\\tiny-qwen-fixture\", \"choices\": [{\"index\": 0, \"delta\": {\"content\": \"\"}, \"finish_reason\": null}]}",
+    "{\"id\": \"chatcmpl-a53c117b41ce4829bc066fcde79153a2\", \"object\": \"chat.completion.chunk\", \"model\": \"artifacts\\\\tiny-qwen-fixture\", \"choices\": [{\"index\": 0, \"delta\": {\"content\": \"\"}, \"finish_reason\": null}]}",
+    "{\"id\": \"chatcmpl-a53c117b41ce4829bc066fcde79153a2\", \"object\": \"chat.completion.chunk\", \"model\": \"artifacts\\\\tiny-qwen-fixture\", \"choices\": [{\"index\": 0, \"delta\": {\"content\": \"\"}, \"finish_reason\": null}]}",
+    "{\"id\": \"chatcmpl-a53c117b41ce4829bc066fcde79153a2\", \"object\": \"chat.completion.chunk\", \"model\": \"artifacts\\\\tiny-qwen-fixture\", \"choices\": [{\"index\": 0, \"delta\": {\"content\": \"\"}, \"finish_reason\": null}]}",
+    "{\"id\": \"chatcmpl-a53c117b41ce4829bc066fcde79153a2\", \"object\": \"chat.completion.chunk\", \"model\": \"artifacts\\\\tiny-qwen-fixture\", \"choices\": [{\"index\": 0, \"delta\": {\"content\": \"\"}, \"finish_reason\": null}]}",
+    "{\"id\": \"chatcmpl-a53c117b41ce4829bc066fcde79153a2\", \"object\": \"chat.completion.chunk\", \"model\": \"artifacts\\\\tiny-qwen-fixture\", \"choices\": [{\"index\": 0, \"delta\": {\"content\": \"report \"}, \"finish_reason\": null}]}",
+    "{\"id\": \"chatcmpl-a53c117b41ce4829bc066fcde79153a2\", \"object\": \"chat.completion.chunk\", \"model\": \"artifacts\\\\tiny-qwen-fixture\", \"choices\": [{\"index\": 0, \"delta\": {\"content\": \"input \"}, \"finish_reason\": null}]}",
+    "{\"id\": \"chatcmpl-a53c117b41ce4829bc066fcde79153a2\", \"object\": \"chat.completion.chunk\", \"model\": \"artifacts\\\\tiny-qwen-fixture\", \"choices\": [{\"index\": 0, \"delta\": {\"content\": \"report \"}, \"finish_reason\": null}]}",
+    "{\"id\": \"chatcmpl-a53c117b41ce4829bc066fcde79153a2\", \"object\": \"chat.completion.chunk\", \"model\": \"artifacts\\\\tiny-qwen-fixture\", \"choices\": [{\"index\": 0, \"delta\": {\"content\": \"input\"}, \"finish_reason\": null}]}",
+    "{\"id\": \"chatcmpl-a53c117b41ce4829bc066fcde79153a2\", \"object\": \"chat.completion.chunk\", \"choices\": [{\"index\": 0, \"delta\": {}, \"finish_reason\": \"stop\"}]}",
+    "[DONE]"
+  ]
+}

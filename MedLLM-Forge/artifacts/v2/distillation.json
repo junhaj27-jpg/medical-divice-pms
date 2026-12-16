@@ -1,0 +1,22 @@
+{
+  "status": "VERIFIED",
+  "mode": "local_logit_training",
+  "history": [
+    {
+      "step": 1,
+      "loss": 1.5313605070114136,
+      "kl": 1.7881393432617188e-07,
+      "cross_entropy": 3.062720775604248
+    },
+    {
+      "step": 2,
+      "loss": 1.5244085788726807,
+      "kl": 1.5044211977510713e-05,
+      "cross_entropy": 3.048802137374878
+    }
+  ],
+  "artifact": "artifacts\\distillation\\1a08ee019e1b451d90a3a4f239e21b23",
+  "quality_retention": null,
+  "limitations": "Training loss is not held-out quality evaluation; registry promotion is separate",
+  "fixture_notice": "Identical random tiny Qwen2 teacher/student; real gradients, not teacher quality retention"
+}

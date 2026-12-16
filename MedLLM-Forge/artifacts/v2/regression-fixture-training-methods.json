@@ -1,0 +1,58 @@
+{
+  "notice": "Random tiny model only; no pretrained or clinical quality claims",
+  "results": {
+    "full": {
+      "status": "COMPLETED",
+      "metrics": {
+        "train_runtime": 0.2751,
+        "train_samples_per_second": 3.635,
+        "train_steps_per_second": 3.635,
+        "total_flos": 6621120.0,
+        "train_loss": 2.858722448348999
+      },
+      "artifact": "artifacts\\training\\fixture-full\\final",
+      "method": "full"
+    },
+    "sft": {
+      "status": "COMPLETED",
+      "metrics": {
+        "train_runtime": 0.0692,
+        "train_samples_per_second": 14.447,
+        "train_steps_per_second": 14.447,
+        "total_flos": 6621120.0,
+        "train_loss": 2.858722448348999
+      },
+      "artifact": "artifacts\\training\\fixture-sft\\final",
+      "method": "sft"
+    },
+    "dpo": {
+      "status": "COMPLETED",
+      "metrics": {
+        "train_runtime": 0.1884,
+        "train_samples_per_second": 5.307,
+        "train_steps_per_second": 5.307,
+        "total_flos": 0.0,
+        "train_loss": 0.6931471824645996,
+        "epoch": 0.00125
+      },
+      "artifact": "artifacts\\training\\fixture-dpo\\final",
+      "method": "dpo"
+    },
+    "grpo": {
+      "status": "COMPLETED",
+      "metrics": {
+        "train_runtime": 0.5957,
+        "train_samples_per_second": 3.357,
+        "train_steps_per_second": 1.679,
+        "total_flos": 0.0,
+        "train_loss": 0.0
+      },
+      "artifact": "artifacts\\training\\fixture-grpo\\final",
+      "method": "grpo"
+    },
+    "qlora": {
+      "status": "SKIPPED",
+      "reason": "QLoRA requires CUDA in this profile"
+    }
+  }
+}

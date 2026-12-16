@@ -1,0 +1,1 @@
+import {describe,it,expect} from 'vitest'; import {formatBytes} from './api'; describe('measurement formatting',()=>{it('does not invent unmeasured values',()=>expect(formatBytes(null)).toBe('미측정'));it('converts real bytes',()=>expect(formatBytes(1073741824)).toBe('1.0 GB'));});

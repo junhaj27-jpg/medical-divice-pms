@@ -1,0 +1,19 @@
+--- a/src/transformers/generation/streamers.py
++++ b/src/transformers/generation/streamers.py
+@@ -16,6 +16,7 @@
+ from __future__ import annotations
+ 
+ import asyncio
++import math
+ from queue import Queue
+ from typing import TYPE_CHECKING, Optional
+ 
+@@ -208,6 +209,8 @@
+     def __init__(
+         self, tokenizer: "AutoTokenizer", skip_prompt: bool = False, timeout: Optional[float] = None, **decode_kwargs
+     ):
++        if timeout is not None and (not math.isfinite(timeout) or timeout < 0):
++            raise ValueError("timeout must be finite and non-negative, or None")
+         super().__init__(tokenizer, skip_prompt, **decode_kwargs)
+         self.text_queue = Queue()
+         self.stop_signal = None

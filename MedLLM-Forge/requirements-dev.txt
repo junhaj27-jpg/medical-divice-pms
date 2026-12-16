@@ -1,0 +1,4 @@
+-r requirements-v4.txt
+pytest==8.3.5
+ruff==0.11.8
+mypy==1.15.0

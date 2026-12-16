@@ -1,0 +1,6 @@
+-r requirements.txt
+optuna==4.3.0
+typer==0.15.3
+click==8.1.8
+opentelemetry-sdk==1.46.1
+prometheus-client==0.21.1

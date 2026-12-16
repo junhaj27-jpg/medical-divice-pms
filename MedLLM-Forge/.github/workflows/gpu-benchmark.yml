@@ -1,0 +1,23 @@
+name: optional-gpu-verification
+on:
+  workflow_dispatch:
+    inputs:
+      authorized_local_gpu:
+        description: Run only on an authorized, configured self-hosted GPU runner
+        required: true
+        type: boolean
+        default: false
+jobs:
+  gpu:
+    if: inputs.authorized_local_gpu
+    runs-on: [self-hosted, linux, x64, gpu]
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -c "import torch; assert torch.cuda.is_available(), 'No GPU available'"
+      - run: python -m pytest -m gpu
+      - run: python -m scripts.v4_gpu_smoke
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-gpu-smoke
+          path: artifacts/v4/gpu-smoke.json

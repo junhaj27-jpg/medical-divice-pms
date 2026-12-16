@@ -1,0 +1,61 @@
+{
+  "id": "25731598d6de43508506c8afba437d7b",
+  "kind": "optimization",
+  "status": "VERIFIED",
+  "progress": 100,
+  "result": {
+    "status": "VERIFIED",
+    "mode": "measured_cpu_operator_fixture",
+    "trials": [
+      {
+        "number": 0,
+        "config": {
+          "threads": 2
+        },
+        "status": "VERIFIED",
+        "mode": "measured_cpu_operator_fixture",
+        "throughput": 32916.36876423577,
+        "ttft_s": null,
+        "p95_s": 4.024003865197301e-05,
+        "memory_bytes": null,
+        "error_rate": 0.0,
+        "quality_pass": true,
+        "times_s": [
+          2.840004162862897e-05,
+          4.320003790780902e-05,
+          2.7300033252686262e-05,
+          2.6699970476329327e-05,
+          2.6300025638192892e-05
+        ],
+        "limitations": "CPU matmul fixture; not LLM GPU optimization"
+      },
+      {
+        "number": 1,
+        "config": {
+          "threads": 1
+        },
+        "status": "VERIFIED",
+        "mode": "measured_cpu_operator_fixture",
+        "throughput": 17373.17353667315,
+        "ttft_s": null,
+        "p95_s": 7.006003288552165e-05,
+        "memory_bytes": null,
+        "error_rate": 0.0,
+        "quality_pass": true,
+        "times_s": [
+          5.5500015150755644e-05,
+          7.370003731921315e-05,
+          5.189998773857951e-05,
+          5.500001134350896e-05,
+          5.169998621568084e-05
+        ],
+        "limitations": "CPU matmul fixture; not LLM GPU optimization"
+      }
+    ],
+    "pareto": [
+      0
+    ],
+    "limitations": "No GPU metrics in CPU fixture; GPU runs require separate held-out quality validation before production"
+  },
+  "error": null
+}

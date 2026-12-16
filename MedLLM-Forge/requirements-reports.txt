@@ -1,0 +1,4 @@
+python-docx==1.2.0
+reportlab==4.4.9
+pypdf==6.21.4
+# A Korean TrueType font and a DOCX/PDF renderer are runtime prerequisites for reviewed exports.

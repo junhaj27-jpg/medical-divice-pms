@@ -1,0 +1,92 @@
+{
+  "status": "VERIFIED",
+  "mode": "measured_cpu",
+  "backend": "custom",
+  "model_revision": "random-tiny-seed-7",
+  "concurrency": 2,
+  "repeats": 5,
+  "input_tokens": 23,
+  "generation_config": {
+    "max_new_tokens": 8,
+    "temperature": 0.0,
+    "top_k": 20,
+    "top_p": 0.9,
+    "seed": 7,
+    "stop": [],
+    "timeout_seconds": 30.0,
+    "candidate_count": 5
+  },
+  "samples": [
+    {
+      "wall_s": 0.06517930002883077,
+      "latency_s": [
+        0.062000000034458935,
+        0.062000000034458935
+      ],
+      "ttft_s": [
+        0.0,
+        0.0
+      ],
+      "output_tokens": 16,
+      "errors": 0
+    },
+    {
+      "wall_s": 0.06260129995644093,
+      "latency_s": [
+        0.06299999996554106,
+        0.06299999996554106
+      ],
+      "ttft_s": [
+        0.015999999945051968,
+        0.015999999945051968
+      ],
+      "output_tokens": 16,
+      "errors": 0
+    },
+    {
+      "wall_s": 0.07646650006063282,
+      "latency_s": [
+        0.0779999999795109,
+        0.0779999999795109
+      ],
+      "ttft_s": [
+        0.0,
+        0.0
+      ],
+      "output_tokens": 16,
+      "errors": 0
+    },
+    {
+      "wall_s": 0.06037500000093132,
+      "latency_s": [
+        0.062000000034458935,
+        0.062000000034458935
+      ],
+      "ttft_s": [
+        0.015000000013969839,
+        0.015000000013969839
+      ],
+      "output_tokens": 16,
+      "errors": 0
+    },
+    {
+      "wall_s": 0.05586800002492964,
+      "latency_s": [
+        0.0470000000204891,
+        0.0470000000204891
+      ],
+      "ttft_s": [
+        0.0,
+        0.0
+      ],
+      "output_tokens": 16,
+      "errors": 0
+    }
+  ],
+  "p95_s": 0.0779999999795109,
+  "mean_s": 0.06240000000689179,
+  "tokens_per_second": 249.61769484326058,
+  "kv_bytes_after": 0,
+  "pretrained": false,
+  "quality": "not measured; educational random or explicitly supplied Tiny checkpoint"
+}

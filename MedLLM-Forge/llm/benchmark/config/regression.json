@@ -1,0 +1,9 @@
+{
+  "minimum_samples": 30,
+  "maximum_coefficient_of_variation": 0.2,
+  "p95_latency_increase": 0.15,
+  "throughput_decrease": 0.15,
+  "memory_increase": 0.1,
+  "quality_decrease": 0.02,
+  "error_rate_increase": 0.01
+}

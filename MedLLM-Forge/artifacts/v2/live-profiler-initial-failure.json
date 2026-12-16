@@ -1,0 +1,8 @@
+{
+  "id": "70a6e183afb84542be3b92a3014b2baf",
+  "kind": "profiler",
+  "status": "FAILED",
+  "progress": 0,
+  "result": {},
+  "error": "ValueError: Unsupported trial kind"
+}

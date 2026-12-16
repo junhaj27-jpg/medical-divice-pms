@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETED",
+  "metrics": {
+    "train_runtime": 0.2547,
+    "train_samples_per_second": 7.853,
+    "train_steps_per_second": 7.853,
+    "total_flos": 14721792.0,
+    "train_loss": 2.8596824407577515
+  },
+  "artifact": "artifacts\\training\\fixture-smoke\\final",
+  "method": "lora",
+  "fixture_notice": "Randomly initialized tiny Qwen2; performance does not represent Qwen2.5-0.5B or medical competence"
+}
