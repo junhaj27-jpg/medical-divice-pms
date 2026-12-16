@@ -1,0 +1,23 @@
+{
+  "platform": "Windows-11-10.0.22621-SP0",
+  "python": "3.12.16",
+  "cuda_available": false,
+  "cuda_runtime": null,
+  "devices": [],
+  "vllm_version": null,
+  "mode": "measured",
+  "nvml": {
+    "status": "SKIPPED",
+    "devices": [],
+    "reason": "NVMLError_LibraryNotFound",
+    "kv_cache": null
+  },
+  "torch_version": "2.6.0+cpu",
+  "disk_free_bytes": 2977964032,
+  "docker": null,
+  "gpu_count": 0,
+  "limitations": [
+    "Hardware capability alone does not prove model/kernel quantization support",
+    "Intel/AMD devices are not CUDA devices in this implementation"
+  ]
+}

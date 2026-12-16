@@ -1,0 +1,54 @@
+{
+  "status": "VERIFIED",
+  "mode": "measured_cpu_operator_fixture",
+  "trials": [
+    {
+      "number": 0,
+      "config": {
+        "threads": 2
+      },
+      "status": "VERIFIED",
+      "mode": "measured_cpu_operator_fixture",
+      "throughput": 28538.823035357844,
+      "ttft_s": null,
+      "p95_s": 4.641996929422021e-05,
+      "memory_bytes": null,
+      "error_rate": 0.0,
+      "quality_pass": true,
+      "times_s": [
+        3.5699980799108744e-05,
+        4.9099966417998075e-05,
+        3.0800001695752144e-05,
+        2.989999484270811e-05,
+        2.9699993319809437e-05
+      ],
+      "limitations": "CPU matmul fixture; not LLM GPU optimization"
+    },
+    {
+      "number": 1,
+      "config": {
+        "threads": 1
+      },
+      "status": "VERIFIED",
+      "mode": "measured_cpu_operator_fixture",
+      "throughput": 16846.361760232674,
+      "ttft_s": null,
+      "p95_s": 7.683999137952924e-05,
+      "memory_bytes": null,
+      "error_rate": 0.0,
+      "quality_pass": true,
+      "times_s": [
+        5.329999839887023e-05,
+        8.239998714998364e-05,
+        5.460000829771161e-05,
+        5.189998773857951e-05,
+        5.460000829771161e-05
+      ],
+      "limitations": "CPU matmul fixture; not LLM GPU optimization"
+    }
+  ],
+  "pareto": [
+    0
+  ],
+  "limitations": "No GPU throughput/TTFT/memory values generated"
+}

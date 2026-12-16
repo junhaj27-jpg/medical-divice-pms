@@ -1,0 +1,18 @@
+{
+  "status": "VERIFIED",
+  "mode": "offline_structure_only",
+  "services": [
+    "backend",
+    "frontend",
+    "grafana",
+    "mlflow",
+    "postgres",
+    "prometheus",
+    "qdrant",
+    "redis",
+    "vllm",
+    "worker"
+  ],
+  "docker_engine_config_validation": "BLOCKED",
+  "limitations": "Does not validate Docker build, image availability, NVIDIA runtime or Compose interpolation"
+}

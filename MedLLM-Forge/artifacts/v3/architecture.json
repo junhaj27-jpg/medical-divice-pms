@@ -1,0 +1,37 @@
+{
+  "config": {
+    "vocab_size": 259,
+    "hidden_size": 64,
+    "num_layers": 2,
+    "num_heads": 4,
+    "num_kv_heads": 2,
+    "intermediate_size": 176,
+    "max_sequence_length": 128,
+    "rope_theta": 10000.0,
+    "rms_eps": 1e-06,
+    "attention_backend": "manual"
+  },
+  "parameters": 109056,
+  "layers": [
+    {
+      "name": "embedding",
+      "parameters": 16576
+    },
+    {
+      "name": "blocks",
+      "parameters": 92416
+    },
+    {
+      "name": "norm",
+      "parameters": 64
+    },
+    {
+      "name": "head",
+      "parameters": 16576
+    }
+  ],
+  "weight_tying": true,
+  "trained": false,
+  "trained_steps": 20,
+  "pretrained": false
+}

@@ -1,0 +1,66 @@
+name: medllm-forge
+x-env: &env
+  DATABASE_URL: postgresql+psycopg://forge:${POSTGRES_PASSWORD:-forge-local}@postgres:5432/forge
+  REDIS_URL: redis://redis:6379/0
+  FORGE_API_KEY: ${FORGE_API_KEY:?Set FORGE_API_KEY in .env}
+  JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET in .env}
+  ALLOW_DOWNLOADS: ${ALLOW_DOWNLOADS:-false}
+  MODEL_ID: ${MODEL_ID:-Qwen/Qwen2.5-0.5B-Instruct}
+  MODEL_REVISION: ${MODEL_REVISION:-main}
+  MODEL_BACKEND: ${MODEL_BACKEND:-transformers}
+  VLLM_URL: http://vllm:8000
+  VLLM_API_KEY: ${VLLM_API_KEY:-local-only-change-me}
+services:
+  postgres:
+    image: postgres:16.8-alpine
+    environment: {POSTGRES_USER: forge, POSTGRES_PASSWORD: '${POSTGRES_PASSWORD:-forge-local}', POSTGRES_DB: forge}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: {test: ['CMD-SHELL', 'pg_isready -U forge'], interval: 5s, retries: 10}
+  redis:
+    image: redis:7.4.3-alpine
+  backend:
+    build: {context: ., dockerfile: infrastructure/Dockerfile.cpu}
+    environment: *env
+    ports: ['127.0.0.1:8000:8000']
+    volumes: [artifacts:/app/artifacts, hf:/root/.cache/huggingface]
+    depends_on: {postgres: {condition: service_healthy}, redis: {condition: service_started}}
+  frontend:
+    build: {context: ./frontend}
+    ports: ['127.0.0.1:3000:80']
+    depends_on: [backend]
+  worker:
+    build: {context: ., dockerfile: infrastructure/Dockerfile.training}
+    environment: *env
+    volumes: [artifacts:/app/artifacts, hf:/root/.cache/huggingface]
+    profiles: [training, full]
+    depends_on: [postgres, redis]
+  qdrant:
+    image: qdrant/qdrant:v1.14.0
+    volumes: [qdrant:/qdrant/storage]
+    profiles: [cpu, gpu, full]
+  vllm:
+    image: vllm/vllm-openai:v0.8.5.post1
+    command: ['--model','Qwen/Qwen2.5-0.5B-Instruct','--api-key','${VLLM_API_KEY:-local-only-change-me}','--max-model-len','4096','--gpu-memory-utilization','0.7']
+    gpus: all
+    volumes: [hf:/root/.cache/huggingface]
+    profiles: [gpu, full]
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.22.0
+    command: ['mlflow','server','--host','0.0.0.0','--backend-store-uri','sqlite:////mlflow/mlflow.db','--default-artifact-root','/mlflow/artifacts']
+    volumes: [mlflow:/mlflow]
+    profiles: [training, full]
+  prometheus:
+    image: prom/prometheus:v3.3.0
+    volumes: ['./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro']
+    profiles: [monitoring, full]
+  grafana:
+    image: grafana/grafana:11.6.1
+    ports: ['127.0.0.1:3001:3000']
+    environment: {GF_SECURITY_ADMIN_PASSWORD: '${GRAFANA_PASSWORD:?Set GRAFANA_PASSWORD}'}
+    profiles: [monitoring, full]
+volumes:
+  pgdata:
+  artifacts:
+  hf:
+  qdrant:
+  mlflow:

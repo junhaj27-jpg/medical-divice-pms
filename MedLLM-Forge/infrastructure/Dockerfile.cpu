@@ -1,0 +1,8 @@
+FROM python:3.11.12-slim
+WORKDIR /app
+COPY requirements.txt .
+COPY requirements-v2.txt .
+COPY llm/serving/requirements-cpu.txt cpu.txt
+RUN pip install --no-cache-dir -r requirements-v2.txt -r cpu.txt
+COPY . .
+CMD ["uvicorn","backend.app.main:app","--host","0.0.0.0","--port","8000"]

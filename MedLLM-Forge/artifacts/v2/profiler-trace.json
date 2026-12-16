@@ -1,0 +1,214 @@
+
+{
+  "schemaVersion": 1,
+  "deviceProperties": [
+  ],
+  "trace_id": "3BB2A680D1C746E6A5CF21B1BFA22151",
+  "profile_memory": 1,
+  "record_shapes": 1,
+  "traceEvents": [
+  {
+    "ph": "X", "cat": "user_annotation", "name": "forge_matmul_fixture", "pid": 34076, "tid": 38732,
+    "ts": 6369433451734.294, "dur": 3294.000,
+    "args": {
+      "External id": 1,"Record function id": 0, "Ev Idx": 0
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::mm", "pid": 34076, "tid": 38732,
+    "ts": 6369433453413.694, "dur": 528.200,
+    "args": {
+      "External id": 2,"Record function id": 0, "Sequence number": 0, "Input type": ["float", "float"], "Ev Idx": 1, "Input Dims": [[128, 128], [128, 128]], "Input Strides": [[128, 1], [128, 1]], "Concrete Inputs": ["", ""], "Fwd thread id": 0
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::resolve_conj", "pid": 34076, "tid": 38732,
+    "ts": 6369433453636.694, "dur": 1.800,
+    "args": {
+      "External id": 3,"Record function id": 0, "Input type": ["float"], "Ev Idx": 2, "Input Dims": [[128, 128]], "Input Strides": [[128, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::resolve_conj", "pid": 34076, "tid": 38732,
+    "ts": 6369433453827.394, "dur": 0.700,
+    "args": {
+      "External id": 4,"Record function id": 0, "Input type": ["float"], "Ev Idx": 3, "Input Dims": [[128, 128]], "Input Strides": [[128, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::resolve_conj", "pid": 34076, "tid": 38732,
+    "ts": 6369433453831.994, "dur": 0.200,
+    "args": {
+      "External id": 5,"Record function id": 0, "Input type": ["float"], "Ev Idx": 4, "Input Dims": [[128, 128]], "Input Strides": [[128, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "X", "cat": "user_annotation", "name": "forge_matmul_fixture", "pid": 34076, "tid": 38732,
+    "ts": 6369433455084.994, "dur": 194.200,
+    "args": {
+      "External id": 6,"Record function id": 0, "Ev Idx": 5
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::mm", "pid": 34076, "tid": 38732,
+    "ts": 6369433455115.194, "dur": 104.400,
+    "args": {
+      "External id": 7,"Record function id": 0, "Sequence number": 0, "Input type": ["float", "float"], "Ev Idx": 6, "Input Dims": [[128, 128], [128, 128]], "Input Strides": [[128, 1], [128, 1]], "Concrete Inputs": ["", ""], "Fwd thread id": 0
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::resolve_conj", "pid": 34076, "tid": 38732,
+    "ts": 6369433455136.294, "dur": 0.300,
+    "args": {
+      "External id": 8,"Record function id": 0, "Input type": ["float"], "Ev Idx": 7, "Input Dims": [[128, 128]], "Input Strides": [[128, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::resolve_conj", "pid": 34076, "tid": 38732,
+    "ts": 6369433455139.694, "dur": 0.100,
+    "args": {
+      "External id": 9,"Record function id": 0, "Input type": ["float"], "Ev Idx": 8, "Input Dims": [[128, 128]], "Input Strides": [[128, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::resolve_conj", "pid": 34076, "tid": 38732,
+    "ts": 6369433455142.294, "dur": 0.100,
+    "args": {
+      "External id": 10,"Record function id": 0, "Input type": ["float"], "Ev Idx": 9, "Input Dims": [[128, 128]], "Input Strides": [[128, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "X", "cat": "user_annotation", "name": "forge_matmul_fixture", "pid": 34076, "tid": 38732,
+    "ts": 6369433455295.394, "dur": 572.800,
+    "args": {
+      "External id": 11,"Record function id": 0, "Ev Idx": 10
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::mm", "pid": 34076, "tid": 38732,
+    "ts": 6369433455307.294, "dur": 484.900,
+    "args": {
+      "External id": 12,"Record function id": 0, "Sequence number": 0, "Input type": ["float", "float"], "Ev Idx": 11, "Input Dims": [[128, 128], [128, 128]], "Input Strides": [[128, 1], [128, 1]], "Concrete Inputs": ["", ""], "Fwd thread id": 0
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::resolve_conj", "pid": 34076, "tid": 38732,
+    "ts": 6369433455313.894, "dur": 0.200,
+    "args": {
+      "External id": 13,"Record function id": 0, "Input type": ["float"], "Ev Idx": 12, "Input Dims": [[128, 128]], "Input Strides": [[128, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::resolve_conj", "pid": 34076, "tid": 38732,
+    "ts": 6369433455316.394, "dur": 0.100,
+    "args": {
+      "External id": 14,"Record function id": 0, "Input type": ["float"], "Ev Idx": 13, "Input Dims": [[128, 128]], "Input Strides": [[128, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "X", "cat": "cpu_op", "name": "aten::resolve_conj", "pid": 34076, "tid": 38732,
+    "ts": 6369433455319.294, "dur": 0.100,
+    "args": {
+      "External id": 15,"Record function id": 0, "Input type": ["float"], "Ev Idx": 14, "Input Dims": [[128, 128]], "Input Strides": [[128, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 34076, "tid": 38732,
+    "ts": 6369433453603.894,
+    "args": {
+      "Device Type": 0, "Ev Idx": 15, "Bytes": 65536, "Device Id": -1, "Addr": 4558659125248, "Total Allocated": 65536, "Total Reserved": 0
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 34076, "tid": 38732,
+    "ts": 6369433453956.994,
+    "args": {
+      "Device Type": 0, "Ev Idx": 16, "Bytes": -65536, "Device Id": -1, "Addr": 4558659125248, "Total Allocated": 0, "Total Reserved": 0
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 34076, "tid": 38732,
+    "ts": 6369433455121.594,
+    "args": {
+      "Device Type": 0, "Ev Idx": 17, "Bytes": 65536, "Device Id": -1, "Addr": 4558659125248, "Total Allocated": 65536, "Total Reserved": 0
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 34076, "tid": 38732,
+    "ts": 6369433455225.694,
+    "args": {
+      "Device Type": 0, "Ev Idx": 18, "Bytes": -65536, "Device Id": -1, "Addr": 4558659125248, "Total Allocated": 0, "Total Reserved": 0
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 34076, "tid": 38732,
+    "ts": 6369433455309.794,
+    "args": {
+      "Device Type": 0, "Ev Idx": 19, "Bytes": 65536, "Device Id": -1, "Addr": 4558659125248, "Total Allocated": 65536, "Total Reserved": 0
+    }
+  },
+  {
+    "ph": "i", "cat": "cpu_instant_event", "s": "t", "name": "[memory]",
+    "pid": 34076, "tid": 38732,
+    "ts": 6369433455803.894,
+    "args": {
+      "Device Type": 0, "Ev Idx": 20, "Bytes": -65536, "Device Id": -1, "Addr": 4558659125248, "Total Allocated": 0, "Total Reserved": 0
+    }
+  },
+  {
+    "name": "thread_name", "ph": "M", "ts": 6369433447313.800, "pid": 34076, "tid": 38732,
+    "args": {
+      "name": "thread 38732 ()"
+    }
+  },
+  {
+    "name": "thread_sort_index", "ph": "M", "ts": 6369433447313.800, "pid": 34076, "tid": 38732,
+    "args": {
+      "sort_index": 38732
+    }
+  },
+  {
+    "name": "thread_name", "ph": "M", "ts": 6369433447313.800, "pid": 34076, "tid": 38732,
+    "args": {
+      "name": "thread 38732 ()"
+    }
+  },
+  {
+    "name": "thread_sort_index", "ph": "M", "ts": 6369433447313.800, "pid": 34076, "tid": 38732,
+    "args": {
+      "sort_index": 38732
+    }
+  },
+  {
+    "ph": "X", "cat": "Trace", "ts": 6369433446621.800, "dur": 9298.100,
+    "pid": "Spans", "tid": "PyTorch Profiler",
+    "name": "PyTorch Profiler (0)",
+    "args": {
+      "Op count": 0
+    }
+  },
+  {
+    "name": "process_sort_index", "ph": "M", "ts": 6369433446621.800,
+    "pid": "Spans", "tid": 0,
+    "args": {
+      "sort_index": 536870912
+    }
+  },
+  {
+    "name": "Iteration Start: PyTorch Profiler", "ph": "i", "s": "g",
+    "pid": "Traces", "tid": "Trace PyTorch Profiler", "ts": 6369433446621.800
+  },
+  {
+    "name": "Record Window End", "ph": "i", "s": "g",
+    "pid": "", "tid": "", "ts": 6369433460749.400
+  }
+  ],
+  "traceName": "artifacts/profiler/a24f6ab56db847debf964101867640c5/trace.json",
+  "displayTimeUnit": "ms",
+  "baseTimeNanoseconds": 1790857026000000000
+}

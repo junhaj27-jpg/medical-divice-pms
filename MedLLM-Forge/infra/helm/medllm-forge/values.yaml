@@ -1,0 +1,25 @@
+namespace: medllm-forge
+replicas: 1
+image:
+  repository: medllm-forge
+  tag: "3.0.0"
+  pullPolicy: IfNotPresent
+existingSecret: forge-runtime
+storage:
+  size: 5Gi
+  accessMode: ReadWriteOnce
+  storageClass: ""
+resources:
+  requests:
+    cpu: "250m"
+    memory: "512Mi"
+  limits:
+    cpu: "2"
+    memory: "2Gi"
+autoscaling:
+  enabled: false
+  minReplicas: 1
+  maxReplicas: 3
+  cpuPercent: 70
+monitoring:
+  enabled: false

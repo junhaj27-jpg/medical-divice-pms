@@ -1,0 +1,451 @@
+{
+  "validate_udi": {
+    "input": {
+      "properties": {
+        "code": {
+          "maxLength": 128,
+          "title": "Code",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code"
+      ],
+      "title": "UDIInput",
+      "type": "object"
+    },
+    "output": {
+      "properties": {
+        "valid_format": {
+          "title": "Valid Format",
+          "type": "boolean"
+        },
+        "registry_verified": {
+          "default": false,
+          "title": "Registry Verified",
+          "type": "boolean"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "valid_format",
+        "reason"
+      ],
+      "title": "UDIOutput",
+      "type": "object"
+    }
+  },
+  "search_documents": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "query": {
+          "maxLength": 8000,
+          "minLength": 1,
+          "title": "Query",
+          "type": "string"
+        },
+        "top_k": {
+          "default": 5,
+          "maximum": 20,
+          "minimum": 1,
+          "title": "Top K",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "title": "Query",
+      "type": "object"
+    },
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "results": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Results",
+          "type": "array"
+        }
+      },
+      "required": [
+        "results"
+      ],
+      "title": "EvidenceOutput",
+      "type": "object"
+    }
+  },
+  "retrieve_document": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "maxLength": 32,
+          "title": "Document Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "document_id"
+      ],
+      "title": "DocumentInput",
+      "type": "object"
+    },
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "title": "Document Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "chunks": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Chunks",
+          "type": "array"
+        }
+      },
+      "required": [
+        "document_id",
+        "name",
+        "chunks"
+      ],
+      "title": "DocumentOutput",
+      "type": "object"
+    }
+  },
+  "compare_document_versions": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "left_id": {
+          "maxLength": 32,
+          "title": "Left Id",
+          "type": "string"
+        },
+        "right_id": {
+          "maxLength": 32,
+          "title": "Right Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "left_id",
+        "right_id"
+      ],
+      "title": "CompareInput",
+      "type": "object"
+    },
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "diff": {
+          "title": "Diff",
+          "type": "string"
+        },
+        "review_required": {
+          "default": true,
+          "title": "Review Required",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "diff"
+      ],
+      "title": "DiffOutput",
+      "type": "object"
+    }
+  },
+  "extract_requirements": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 16000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "TextInput",
+      "type": "object"
+    },
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "items": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Items",
+          "type": "array"
+        },
+        "mode": {
+          "default": "deterministic_rules",
+          "title": "Mode",
+          "type": "string"
+        },
+        "review_required": {
+          "default": true,
+          "title": "Review Required",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "title": "ExtractionOutput",
+      "type": "object"
+    }
+  },
+  "generate_test_cases": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 16000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "TextInput",
+      "type": "object"
+    },
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "items": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Items",
+          "type": "array"
+        },
+        "mode": {
+          "default": "deterministic_rules",
+          "title": "Mode",
+          "type": "string"
+        },
+        "review_required": {
+          "default": true,
+          "title": "Review Required",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "title": "ExtractionOutput",
+      "type": "object"
+    }
+  },
+  "validate_json": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "additionalProperties": true,
+          "title": "Value",
+          "type": "object"
+        }
+      },
+      "required": [
+        "value"
+      ],
+      "title": "JsonInput",
+      "type": "object"
+    },
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "valid": {
+          "title": "Valid",
+          "type": "boolean"
+        },
+        "schema_name": {
+          "default": "Review",
+          "title": "Schema Name",
+          "type": "string"
+        },
+        "errors": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Errors",
+          "type": "array"
+        }
+      },
+      "required": [
+        "valid"
+      ],
+      "title": "JsonOutput",
+      "type": "object"
+    }
+  },
+  "calculate_metrics": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "prediction": {
+          "maxLength": 16000,
+          "title": "Prediction",
+          "type": "string"
+        },
+        "reference": {
+          "maxLength": 16000,
+          "title": "Reference",
+          "type": "string"
+        }
+      },
+      "required": [
+        "prediction",
+        "reference"
+      ],
+      "title": "MetricsInput",
+      "type": "object"
+    },
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "exact_match": {
+          "title": "Exact Match",
+          "type": "number"
+        },
+        "precision": {
+          "title": "Precision",
+          "type": "number"
+        },
+        "recall": {
+          "title": "Recall",
+          "type": "number"
+        },
+        "f1": {
+          "title": "F1",
+          "type": "number"
+        },
+        "rouge_l": {
+          "title": "Rouge L",
+          "type": "number"
+        }
+      },
+      "required": [
+        "exact_match",
+        "precision",
+        "recall",
+        "f1",
+        "rouge_l"
+      ],
+      "title": "MetricsOutput",
+      "type": "object"
+    }
+  },
+  "get_gpu_status": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {},
+      "title": "EmptyInput",
+      "type": "object"
+    },
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "data": {
+          "additionalProperties": true,
+          "title": "Data",
+          "type": "object"
+        }
+      },
+      "required": [
+        "data"
+      ],
+      "title": "StatusOutput",
+      "type": "object"
+    }
+  },
+  "get_model_status": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {},
+      "title": "EmptyInput",
+      "type": "object"
+    },
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "data": {
+          "additionalProperties": true,
+          "title": "Data",
+          "type": "object"
+        }
+      },
+      "required": [
+        "data"
+      ],
+      "title": "StatusOutput",
+      "type": "object"
+    }
+  },
+  "generate_report": {
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "additionalProperties": true,
+          "title": "Value",
+          "type": "object"
+        }
+      },
+      "required": [
+        "value"
+      ],
+      "title": "JsonInput",
+      "type": "object"
+    },
+    "output": {
+      "additionalProperties": false,
+      "properties": {
+        "format": {
+          "default": "markdown",
+          "title": "Format",
+          "type": "string"
+        },
+        "content": {
+          "title": "Content",
+          "type": "string"
+        },
+        "review_required": {
+          "default": true,
+          "title": "Review Required",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "content"
+      ],
+      "title": "ReportOutput",
+      "type": "object"
+    }
+  }
+}

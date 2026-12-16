@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "torch": "2.6.0+cpu",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "cuda_available": false,
+  "cpu_threads": 1,
+  "pretrained": false
+}

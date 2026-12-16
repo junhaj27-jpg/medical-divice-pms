@@ -1,0 +1,28 @@
+[
+  {
+    "scores": {
+      "schema": 0.0,
+      "fields": 0.0,
+      "citations": 0.0,
+      "evidence": 0.0,
+      "conciseness": 0.0,
+      "abstention": 0.0,
+      "tools": 0.0
+    },
+    "total": 0.0,
+    "valid": false
+  },
+  {
+    "scores": {
+      "schema": 0.0,
+      "fields": 0.0,
+      "citations": 0.0,
+      "evidence": 0.0,
+      "conciseness": 0.0,
+      "abstention": 0.0,
+      "tools": 0.0
+    },
+    "total": 0.0,
+    "valid": false
+  }
+]

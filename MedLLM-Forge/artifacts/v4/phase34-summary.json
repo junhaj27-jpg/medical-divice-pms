@@ -1,0 +1,908 @@
+{
+  "magnitude": {
+    "status": "VERIFIED",
+    "mode": "measured_cpu",
+    "results": [
+      {
+        "method": "magnitude",
+        "ratio": 0,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 109056,
+        "logical_weight_elements": 109056,
+        "nonzero_elements": 109056,
+        "disk_bytes": 444098,
+        "intermediate_size": 176,
+        "perplexity": 248.9151947442095,
+        "loss": 5.5171122550964355,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.0026305000064894557,
+          0.0038044999819248915,
+          0.00544919993262738,
+          0.007238600053824484,
+          0.006017099949531257
+        ],
+        "prefill_tokens_per_second": 8949.91629547597,
+        "process_rss_bytes": 192114688,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      },
+      {
+        "method": "magnitude",
+        "ratio": 0.1,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 109056,
+        "logical_weight_elements": 109056,
+        "nonzero_elements": 98183,
+        "disk_bytes": 444098,
+        "intermediate_size": 176,
+        "perplexity": 249.3090887919449,
+        "loss": 5.518693447113037,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.005568500026129186,
+          0.007237599929794669,
+          0.005647700047120452,
+          0.004768799990415573,
+          0.006046899943612516
+        ],
+        "prefill_tokens_per_second": 7687.182920232187,
+        "process_rss_bytes": 196669440,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      },
+      {
+        "method": "magnitude",
+        "ratio": 0.2,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 109056,
+        "logical_weight_elements": 109056,
+        "nonzero_elements": 87309,
+        "disk_bytes": 444098,
+        "intermediate_size": 176,
+        "perplexity": 249.63419918285786,
+        "loss": 5.519996643066406,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.004499600036069751,
+          0.0034426000202074647,
+          0.00335719995200634,
+          0.004199099959805608,
+          0.004083600011654198
+        ],
+        "prefill_tokens_per_second": 11490.08534491962,
+        "process_rss_bytes": 197283840,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      },
+      {
+        "method": "magnitude",
+        "ratio": 0.3,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 109056,
+        "logical_weight_elements": 109056,
+        "nonzero_elements": 76436,
+        "disk_bytes": 444098,
+        "intermediate_size": 176,
+        "perplexity": 247.5419321253353,
+        "loss": 5.511579990386963,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.002166799968108535,
+          0.0026689000660553575,
+          0.0034083001082763076,
+          0.00764080008957535,
+          0.005753799923695624
+        ],
+        "prefill_tokens_per_second": 10398.084829004742,
+        "process_rss_bytes": 196493312,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      },
+      {
+        "method": "magnitude",
+        "ratio": 0.4,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 109056,
+        "logical_weight_elements": 109056,
+        "nonzero_elements": 65562,
+        "disk_bytes": 444098,
+        "intermediate_size": 176,
+        "perplexity": 246.27357799745369,
+        "loss": 5.506443023681641,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.006550400052219629,
+          0.0056971999583765864,
+          0.00606409995816648,
+          0.005647500045597553,
+          0.005536100012250245
+        ],
+        "prefill_tokens_per_second": 7628.333998874609,
+        "process_rss_bytes": 196653056,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      },
+      {
+        "method": "magnitude",
+        "ratio": 0.5,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 109056,
+        "logical_weight_elements": 109056,
+        "nonzero_elements": 54688,
+        "disk_bytes": 444098,
+        "intermediate_size": 176,
+        "perplexity": 250.64912441491882,
+        "loss": 5.524054050445557,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.0076268999837338924,
+          0.006392900017090142,
+          0.009875999996438622,
+          0.007216899888589978,
+          0.006144200102426112
+        ],
+        "prefill_tokens_per_second": 6039.149796971471,
+        "process_rss_bytes": 196595712,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      }
+    ],
+    "pretrained": false,
+    "ram_scope": "process RSS snapshots; not isolated model allocation or measured peak"
+  },
+  "structured": {
+    "status": "VERIFIED",
+    "mode": "measured_cpu",
+    "results": [
+      {
+        "method": "structured",
+        "ratio": 0,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 109056,
+        "logical_weight_elements": 109056,
+        "nonzero_elements": 109056,
+        "disk_bytes": 444122,
+        "intermediate_size": 176,
+        "perplexity": 248.9151947442095,
+        "loss": 5.5171122550964355,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.0070362999103963375,
+          0.005487399990670383,
+          0.00848369998857379,
+          0.012421400053426623,
+          0.00925849995110184
+        ],
+        "prefill_tokens_per_second": 5270.888544317011,
+        "process_rss_bytes": 195657728,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      },
+      {
+        "method": "structured",
+        "ratio": 0.1,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 102528,
+        "logical_weight_elements": 102528,
+        "nonzero_elements": 102528,
+        "disk_bytes": 418010,
+        "intermediate_size": 159,
+        "perplexity": 248.4163579549466,
+        "loss": 5.515106201171875,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.005882800091058016,
+          0.006490199943073094,
+          0.005614100024104118,
+          0.00810569990426302,
+          0.0059631000040099025
+        ],
+        "prefill_tokens_per_second": 7018.9887114409175,
+        "process_rss_bytes": 196329472,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      },
+      {
+        "method": "structured",
+        "ratio": 0.2,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 95616,
+        "logical_weight_elements": 95616,
+        "nonzero_elements": 95616,
+        "disk_bytes": 390362,
+        "intermediate_size": 141,
+        "perplexity": 247.57675554600826,
+        "loss": 5.511720657348633,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.009074300061911345,
+          0.0062784000765532255,
+          0.008690699934959412,
+          0.007259199977852404,
+          0.008462500059977174
+        ],
+        "prefill_tokens_per_second": 5658.22792776837,
+        "process_rss_bytes": 196653056,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      },
+      {
+        "method": "structured",
+        "ratio": 0.3,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 89088,
+        "logical_weight_elements": 89088,
+        "nonzero_elements": 89088,
+        "disk_bytes": 364250,
+        "intermediate_size": 124,
+        "perplexity": 247.54795209529792,
+        "loss": 5.511604309082031,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.006065799971111119,
+          0.007240599952638149,
+          0.006795600056648254,
+          0.0070418999530375,
+          0.007599800010211766
+        ],
+        "prefill_tokens_per_second": 6475.994219525931,
+        "process_rss_bytes": 196128768,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      },
+      {
+        "method": "structured",
+        "ratio": 0.4,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 82176,
+        "logical_weight_elements": 82176,
+        "nonzero_elements": 82176,
+        "disk_bytes": 336602,
+        "intermediate_size": 106,
+        "perplexity": 247.74822901308383,
+        "loss": 5.512413024902344,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.006535000051371753,
+          0.005655599990859628,
+          0.005555099924094975,
+          0.0074507000390440226,
+          0.005756699945777655
+        ],
+        "prefill_tokens_per_second": 7269.061914803621,
+        "process_rss_bytes": 196395008,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      },
+      {
+        "method": "structured",
+        "ratio": 0.5,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 75264,
+        "logical_weight_elements": 75264,
+        "nonzero_elements": 75264,
+        "disk_bytes": 308954,
+        "intermediate_size": 88,
+        "perplexity": 247.7758742767675,
+        "loss": 5.512524604797363,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.00847180001437664,
+          0.01148829993326217,
+          0.006060900050215423,
+          0.007788899936713278,
+          0.006792800035327673
+        ],
+        "prefill_tokens_per_second": 5541.503401666046,
+        "process_rss_bytes": 196227072,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      }
+    ],
+    "pretrained": false,
+    "ram_scope": "process RSS snapshots; not isolated model allocation or measured peak"
+  },
+  "fp32": {
+    "status": "VERIFIED",
+    "mode": "measured_cpu",
+    "results": [
+      {
+        "method": "fp32",
+        "ratio": 0,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 109056,
+        "logical_weight_elements": 109056,
+        "nonzero_elements": 109056,
+        "disk_bytes": 443978,
+        "intermediate_size": 176,
+        "perplexity": 248.9151947442095,
+        "loss": 5.5171122550964355,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.004916199948638678,
+          0.008479999960400164,
+          0.009426600066944957,
+          0.008864999981597066,
+          0.00924970000050962
+        ],
+        "prefill_tokens_per_second": 5496.183211733554,
+        "process_rss_bytes": 196071424,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      }
+    ],
+    "pretrained": false,
+    "ram_scope": "process RSS snapshots; not isolated model allocation or measured peak"
+  },
+  "fp16": {
+    "status": "VERIFIED",
+    "mode": "measured_cpu",
+    "results": [
+      {
+        "method": "fp16",
+        "ratio": 0,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 109056,
+        "logical_weight_elements": 109056,
+        "nonzero_elements": 109056,
+        "disk_bytes": 225866,
+        "intermediate_size": 176,
+        "perplexity": 248.54526950703038,
+        "loss": 5.515625,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.04178369999863207,
+          0.04270599992014468,
+          0.038224800024181604,
+          0.03363870002795011,
+          0.02878190006595105
+        ],
+        "prefill_tokens_per_second": 1215.3286975576407,
+        "process_rss_bytes": 196677632,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      }
+    ],
+    "pretrained": false,
+    "ram_scope": "process RSS snapshots; not isolated model allocation or measured peak"
+  },
+  "bf16": {
+    "status": "VERIFIED",
+    "mode": "measured_cpu",
+    "results": [
+      {
+        "method": "bf16",
+        "ratio": 0,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 109056,
+        "logical_weight_elements": 109056,
+        "nonzero_elements": 109056,
+        "disk_bytes": 225866,
+        "intermediate_size": 176,
+        "perplexity": 244.69193226422038,
+        "loss": 5.5,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.010196199989877641,
+          0.00955930002965033,
+          0.009325499995611608,
+          0.012873500003479421,
+          0.014068700023926795
+        ],
+        "prefill_tokens_per_second": 4016.1932883007016,
+        "process_rss_bytes": 199708672,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      }
+    ],
+    "pretrained": false,
+    "ram_scope": "process RSS snapshots; not isolated model allocation or measured peak"
+  },
+  "int8": {
+    "status": "VERIFIED",
+    "mode": "measured_cpu",
+    "results": [
+      {
+        "method": "int8",
+        "ratio": 0,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 16896,
+        "logical_weight_elements": 125632,
+        "nonzero_elements": 124738,
+        "disk_bytes": 194746,
+        "intermediate_size": 176,
+        "perplexity": 248.91578820498742,
+        "loss": 5.517114639282227,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.007086999947205186,
+          0.007434000028297305,
+          0.008354999939911067,
+          0.007418300025165081,
+          0.008248199941590428
+        ],
+        "prefill_tokens_per_second": 5837.7116348929885,
+        "process_rss_bytes": 200421376,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": "reference dequantization"
+      }
+    ],
+    "pretrained": false,
+    "ram_scope": "process RSS snapshots; not isolated model allocation or measured peak"
+  },
+  "int4": {
+    "status": "VERIFIED",
+    "mode": "measured_cpu",
+    "results": [
+      {
+        "method": "int4",
+        "ratio": 0,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 16896,
+        "logical_weight_elements": 125632,
+        "nonzero_elements": 109205,
+        "disk_bytes": 140346,
+        "intermediate_size": 176,
+        "perplexity": 248.4026176535388,
+        "loss": 5.515050888061523,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.014342100010253489,
+          0.012310999911278486,
+          0.011456500040367246,
+          0.013592100003734231,
+          0.01273150008637458
+        ],
+        "prefill_tokens_per_second": 3491.988599330602,
+        "process_rss_bytes": 200364032,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": "reference dequantization"
+      }
+    ],
+    "pretrained": false,
+    "ram_scope": "process RSS snapshots; not isolated model allocation or measured peak"
+  },
+  "dynamic_int8": {
+    "status": "VERIFIED",
+    "mode": "measured_cpu",
+    "results": [
+      {
+        "method": "dynamic_int8",
+        "ratio": 0,
+        "original_parameters": 109056,
+        "status": "VERIFIED",
+        "trainable_parameter_elements": 16896,
+        "logical_weight_elements": 125632,
+        "nonzero_elements": 124311,
+        "disk_bytes": 195811,
+        "intermediate_size": 176,
+        "perplexity": 248.82334407609534,
+        "loss": 5.516743183135986,
+        "next_token_accuracy": 0.0,
+        "latency_samples_s": [
+          0.010471199988387525,
+          0.00945570005569607,
+          0.008621699991635978,
+          0.008384699933230877,
+          0.011803800007328391
+        ],
+        "prefill_tokens_per_second": 4616.606242667522,
+        "process_rss_bytes": 202133504,
+        "vram_allocated_bytes": null,
+        "quality_scope": "provided synthetic byte-token next-token targets; not clinical task accuracy",
+        "speedup_claim": "none; compare saved measurements, sparsity alone does not reduce dense compute",
+        "weight_only_forward": null
+      }
+    ],
+    "pretrained": false,
+    "ram_scope": "process RSS snapshots; not isolated model allocation or measured peak"
+  },
+  "hybrid_cpu": {
+    "status": "VERIFIED",
+    "mode": "cpu",
+    "placement_load_s": 0.007118499954231083,
+    "cpu_ram_rss_bytes": 201150464,
+    "gpu_allocated_bytes": null,
+    "cpu_gpu_transfer_s": 0.0,
+    "total_response_s": 0.07078019995242357,
+    "tokens_per_second": 113.02595931316063,
+    "token_ids": [
+      122,
+      122,
+      122,
+      122,
+      122,
+      122,
+      122,
+      122
+    ],
+    "estimates": {
+      "ram_bytes_estimate": 627200,
+      "gpu_bytes_estimate": {},
+      "devices": {
+        "0": "cpu",
+        "1": "cpu"
+      },
+      "scope": "weights plus one request KV and 25% margin; runtime allocator peaks must be measured"
+    },
+    "pretrained": false,
+    "kv_bytes_after": 0,
+    "memory_limit_scope": "pre-load admission estimate, not an OS/cgroup hard memory limit"
+  },
+  "hybrid_gpu": {
+    "status": "BLOCKED",
+    "mode": "gpu",
+    "reason": "Requested CUDA device is unavailable",
+    "execution_performed": false
+  },
+  "context": {
+    "status": "VERIFIED",
+    "mode": "measured_synthetic_cpu",
+    "results": [
+      {
+        "length": 512,
+        "position": "start",
+        "method": "full",
+        "status": "SKIPPED",
+        "reason": "Actual Tiny context window is 128 byte tokens"
+      },
+      {
+        "length": 512,
+        "position": "start",
+        "method": "rag",
+        "status": "VERIFIED",
+        "chunk_budget_exhausted": false,
+        "evaluated_chunks": 1,
+        "total_chunks": 8,
+        "generation_exact_id": 0,
+        "evidence_location_recall": 1,
+        "information_missing": 0,
+        "needle_byte_offset": 0,
+        "selected_byte_offsets": [
+          0
+        ],
+        "latency_s": 0.051611099974252284,
+        "kv_bytes_after": 0
+      },
+      {
+        "length": 512,
+        "position": "middle",
+        "method": "full",
+        "status": "SKIPPED",
+        "reason": "Actual Tiny context window is 128 byte tokens"
+      },
+      {
+        "length": 512,
+        "position": "middle",
+        "method": "rag",
+        "status": "VERIFIED",
+        "chunk_budget_exhausted": false,
+        "evaluated_chunks": 1,
+        "total_chunks": 8,
+        "generation_exact_id": 0,
+        "evidence_location_recall": 0,
+        "information_missing": 1,
+        "needle_byte_offset": 246,
+        "selected_byte_offsets": [
+          192
+        ],
+        "latency_s": 0.04494859999977052,
+        "kv_bytes_after": 0
+      },
+      {
+        "length": 512,
+        "position": "end",
+        "method": "full",
+        "status": "SKIPPED",
+        "reason": "Actual Tiny context window is 128 byte tokens"
+      },
+      {
+        "length": 512,
+        "position": "end",
+        "method": "rag",
+        "status": "VERIFIED",
+        "chunk_budget_exhausted": false,
+        "evaluated_chunks": 1,
+        "total_chunks": 8,
+        "generation_exact_id": 0,
+        "evidence_location_recall": 1,
+        "information_missing": 0,
+        "needle_byte_offset": 493,
+        "selected_byte_offsets": [
+          448
+        ],
+        "latency_s": 0.05734539998229593,
+        "kv_bytes_after": 0
+      },
+      {
+        "length": 1024,
+        "position": "start",
+        "method": "full",
+        "status": "SKIPPED",
+        "reason": "Actual Tiny context window is 128 byte tokens"
+      },
+      {
+        "length": 1024,
+        "position": "start",
+        "method": "rag",
+        "status": "VERIFIED",
+        "chunk_budget_exhausted": false,
+        "evaluated_chunks": 1,
+        "total_chunks": 16,
+        "generation_exact_id": 0,
+        "evidence_location_recall": 1,
+        "information_missing": 0,
+        "needle_byte_offset": 0,
+        "selected_byte_offsets": [
+          0
+        ],
+        "latency_s": 0.04666320001706481,
+        "kv_bytes_after": 0
+      },
+      {
+        "length": 1024,
+        "position": "middle",
+        "method": "full",
+        "status": "SKIPPED",
+        "reason": "Actual Tiny context window is 128 byte tokens"
+      },
+      {
+        "length": 1024,
+        "position": "middle",
+        "method": "rag",
+        "status": "VERIFIED",
+        "chunk_budget_exhausted": false,
+        "evaluated_chunks": 1,
+        "total_chunks": 16,
+        "generation_exact_id": 0,
+        "evidence_location_recall": 0,
+        "information_missing": 1,
+        "needle_byte_offset": 502,
+        "selected_byte_offsets": [
+          448
+        ],
+        "latency_s": 0.05121659999713302,
+        "kv_bytes_after": 0
+      },
+      {
+        "length": 1024,
+        "position": "end",
+        "method": "full",
+        "status": "SKIPPED",
+        "reason": "Actual Tiny context window is 128 byte tokens"
+      },
+      {
+        "length": 1024,
+        "position": "end",
+        "method": "rag",
+        "status": "VERIFIED",
+        "chunk_budget_exhausted": false,
+        "evaluated_chunks": 1,
+        "total_chunks": 16,
+        "generation_exact_id": 0,
+        "evidence_location_recall": 1,
+        "information_missing": 0,
+        "needle_byte_offset": 1005,
+        "selected_byte_offsets": [
+          960
+        ],
+        "latency_s": 0.05086760001722723,
+        "kv_bytes_after": 0
+      }
+    ],
+    "model_context_window": 128,
+    "pretrained": false,
+    "scope": "Tiny educational generation plus measured lexical evidence retrieval; no long-context model capability claim"
+  },
+  "fault": {
+    "status": "VERIFIED",
+    "scope": "isolated local synthetic fault lab",
+    "results": [
+      {
+        "scenario": "queue_overflow",
+        "status": "VERIFIED",
+        "detection_s": 0.00036319997161626816
+      },
+      {
+        "scenario": "model_worker_exception",
+        "status": "VERIFIED",
+        "detection_s": 0.00213789998088032,
+        "recovery_s": 0.017817600048147142,
+        "failed_request_state": "FAILED",
+        "recovered": true,
+        "kv_bytes_after": 0
+      },
+      {
+        "scenario": "stream_disconnect",
+        "status": "VERIFIED",
+        "cleanup_s": 0.00529380002990365,
+        "state": "CANCELLED",
+        "kv_bytes_after": 0
+      },
+      {
+        "scenario": "isolated_database_recovery",
+        "status": "VERIFIED",
+        "attempts": 2,
+        "recovery_s": 0.022306500002741814,
+        "result": 1
+      },
+      {
+        "scenario": "dependency_circuit",
+        "status": "VERIFIED",
+        "open_call_prevented": true,
+        "recovered": true,
+        "scope": "simulated dependency exception; no Redis service was stopped"
+      },
+      {
+        "scenario": "corrupt_checkpoint",
+        "status": "VERIFIED",
+        "detected_error": "IndexError",
+        "scope": "owned disposable checkpoint only"
+      }
+    ],
+    "external_systems_modified": false,
+    "process_termination": "NOT_RUN: no production worker killed",
+    "gpu_oom": "SKIPPED: CUDA unavailable",
+    "docker_dependency_shutdown": "BLOCKED: Docker unavailable",
+    "duplicate_generation_requests": 0,
+    "duplicate_count_scope": "one generation call per intended request; retries applied only to read-only isolated DB operation"
+  },
+  "source": {
+    "status": "VERIFIED",
+    "symbols": 42,
+    "answer": {
+      "status": "VERIFIED",
+      "evidence": [
+        {
+          "file": "C:\\Users\\정준하\\Documents\\Codex\\2026-12-14\\files-pasted-by-the-user-senior\\work\\MedLLM-Forge-push\\llm\\custom_model\\generation.py",
+          "name": "generate",
+          "kind": "function",
+          "line": 23,
+          "end_line": 67,
+          "docstring": "Single-request token iterator. Callers own cancellation and KV state.",
+          "complexity_approximation": 18,
+          "bases": [],
+          "score": 2.9333347968403833
+        },
+        {
+          "file": "C:\\Users\\정준하\\Documents\\Codex\\2026-12-14\\files-pasted-by-the-user-senior\\work\\MedLLM-Forge-push\\llm\\custom_model\\kv_cache.py",
+          "name": "KVCache.length",
+          "kind": "function",
+          "line": 14,
+          "end_line": 15,
+          "docstring": null,
+          "complexity_approximation": 1,
+          "bases": [],
+          "score": 2.554416646841338
+        },
+        {
+          "file": "C:\\Users\\정준하\\Documents\\Codex\\2026-12-14\\files-pasted-by-the-user-senior\\work\\MedLLM-Forge-push\\llm\\custom_model\\kv_cache.py",
+          "name": "KVCache.bytes",
+          "kind": "function",
+          "line": 18,
+          "end_line": 19,
+          "docstring": null,
+          "complexity_approximation": 3,
+          "bases": [],
+          "score": 2.554416646841338
+        },
+        {
+          "file": "C:\\Users\\정준하\\Documents\\Codex\\2026-12-14\\files-pasted-by-the-user-senior\\work\\MedLLM-Forge-push\\llm\\custom_model\\kv_cache.py",
+          "name": "KVCache",
+          "kind": "class",
+          "line": 6,
+          "end_line": 19,
+          "docstring": "Returned to the caller, never stored globally or shared between requests.",
+          "complexity_approximation": 3,
+          "bases": [],
+          "score": 2.15872387882805
+        }
+      ],
+      "answer_type": "source-grounded extractive symbol references; no invented execution relationships"
+    }
+  },
+  "tiny_replay": {
+    "status": "ABORTED",
+    "mode": "measured_synthetic_local",
+    "concurrency": 1,
+    "pattern": "constant",
+    "results": [
+      {
+        "id": "synthetic-0",
+        "scenario": "A",
+        "prompt_sha256": "386b3b53941d86e773d03d4ca1f0b69f3ae57d790951107737766408cc6489da",
+        "max_new_tokens": 4,
+        "source": "synthetic",
+        "status": "ABORTED",
+        "reason": [
+          "RAM limit"
+        ]
+      },
+      {
+        "id": "synthetic-1",
+        "scenario": "F",
+        "prompt_sha256": "b5fd517f2b6bae3efff318f209b15b362f9d6f9ff0e8510f26ab5aef9b967eef",
+        "max_new_tokens": 8,
+        "source": "synthetic",
+        "status": "ABORTED",
+        "reason": [
+          "RAM limit"
+        ]
+      }
+    ],
+    "summary": {
+      "requests": 2,
+      "completed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "aborted": 2,
+      "p95_s": null,
+      "mean_s": null,
+      "requests_per_second": 0.0,
+      "output_tokens_per_second": 0.0,
+      "elapsed_s": 0.06710060010664165
+    },
+    "raw_user_text_recorded": false,
+    "target": "in-process owned custom engine",
+    "budget": {
+      "max_host_ram_percent": 95,
+      "minimum_free_ram_bytes": 268435456,
+      "max_host_cpu_percent": 95,
+      "concurrency": 1,
+      "requests": 2,
+      "scope": "explicit bounded Tiny follow-up; earlier default guard result preserved"
+    }
+  }
+}

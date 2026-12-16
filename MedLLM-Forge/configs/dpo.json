@@ -1,0 +1,17 @@
+{
+  "dataset_id": "replace-with-uploaded-dataset-id",
+  "method": "dpo",
+  "learning_rate": 0.0002,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 4,
+  "num_train_epochs": 1.0,
+  "max_seq_length": 256,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "warmup_ratio": 0.03,
+  "weight_decay": 0.01,
+  "random_seed": 42,
+  "max_steps": 10,
+  "resume_from_checkpoint": null
+}

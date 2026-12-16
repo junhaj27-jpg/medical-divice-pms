@@ -1,0 +1,217 @@
+{
+  "status": "VERIFIED",
+  "architecture": {
+    "config": {
+      "vocab_size": 259,
+      "hidden_size": 64,
+      "num_layers": 2,
+      "num_heads": 4,
+      "num_kv_heads": 2,
+      "intermediate_size": 176,
+      "max_sequence_length": 128,
+      "rope_theta": 10000.0,
+      "rms_eps": 1e-06,
+      "attention_backend": "manual"
+    },
+    "parameters": 109056,
+    "layers": [
+      {
+        "name": "embedding",
+        "parameters": 16576
+      },
+      {
+        "name": "blocks",
+        "parameters": 92416
+      },
+      {
+        "name": "norm",
+        "parameters": 64
+      },
+      {
+        "name": "head",
+        "parameters": 16576
+      }
+    ],
+    "weight_tying": true,
+    "trained": false,
+    "training_steps": 0,
+    "pretrained": false
+  },
+  "training_job": {
+    "id": "0e6fb23b797a4974b432cd2bd95b8529",
+    "kind": "transformer_train",
+    "status": "VERIFIED",
+    "progress": 100,
+    "result": {
+      "status": "VERIFIED",
+      "mode": "measured_cpu",
+      "parameters": 109056,
+      "history": [
+        {
+          "step": 1,
+          "loss": 5.515796184539795,
+          "perplexity": 248.58782025652047
+        },
+        {
+          "step": 2,
+          "loss": 5.085184097290039,
+          "perplexity": 161.6096884048248
+        }
+      ],
+      "checkpoint": "artifacts\\custom_model\\0e6fb23b797a4974b432cd2bd95b8529\\checkpoint.pt",
+      "pretrained": false
+    },
+    "error": null
+  },
+  "generation": {
+    "token_ids": [
+      104,
+      104,
+      104,
+      104
+    ],
+    "text": "eeee",
+    "input_token_ids": [
+      1,
+      85,
+      104,
+      121,
+      108,
+      104,
+      122,
+      61
+    ],
+    "first_layer_first_head_attention": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.5260562300682068,
+        0.4739437401294708,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.34108784794807434,
+        0.3339167535305023,
+        0.3249954581260681,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.2532120645046234,
+        0.25172364711761475,
+        0.2556956112384796,
+        0.2393687516450882,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.19887733459472656,
+        0.19931240379810333,
+        0.2021171897649765,
+        0.20311833918094635,
+        0.19657473266124725,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.17528405785560608,
+        0.17664508521556854,
+        0.16911397874355316,
+        0.16362883150577545,
+        0.15398342907428741,
+        0.16134458780288696,
+        0.0,
+        0.0
+      ],
+      [
+        0.14190295338630676,
+        0.15079466998577118,
+        0.14117421209812164,
+        0.14373190701007843,
+        0.14080995321273804,
+        0.14110687375068665,
+        0.1404794156551361,
+        0.0
+      ],
+      [
+        0.12704956531524658,
+        0.11787045747041702,
+        0.12556016445159912,
+        0.12880565226078033,
+        0.12353857606649399,
+        0.12415006011724472,
+        0.12659884989261627,
+        0.12642668187618256
+      ]
+    ],
+    "training_steps": 2,
+    "pretrained": false,
+    "purpose": "educational",
+    "checkpoint_job_id": "0e6fb23b797a4974b432cd2bd95b8529"
+  },
+  "prompt": {
+    "text": "Review S1",
+    "prompt_id": "2ec601f1659e44acab1cf90d80b35f20",
+    "version": 1
+  },
+  "document": {
+    "id": "e675450fa87146948b3030c9ecd3dc58",
+    "manifest": {
+      "sha256": "0479b3418975fb89442e93c25f33e30ce31c197edb06a669921bf5aa0d1bcfaa",
+      "suffix": ".csv",
+      "rights_confirmed": true,
+      "status": "VERIFIED",
+      "engine": "local_text",
+      "reason": null,
+      "raw_file_retained": false
+    },
+    "extraction": {
+      "document_type": "unclassified",
+      "summary": "Expert classification required",
+      "sources": [
+        {
+          "page": 1,
+          "text": "id,status\nCAPA-1,pending review\n",
+          "box": null,
+          "confidence": null
+        }
+      ],
+      "tables": [
+        {
+          "source_page": 1,
+          "rows": [
+            [
+              "id",
+              "status"
+            ],
+            [
+              "CAPA-1",
+              "pending review"
+            ]
+          ]
+        }
+      ],
+      "review_required": true,
+      "status": "pending_review"
+    }
+  }
+}

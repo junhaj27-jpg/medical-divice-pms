@@ -1,0 +1,6 @@
+apiVersion: v2
+name: medllm-forge
+description: Optional local platform infrastructure; no cluster deployment performed
+type: application
+version: 3.0.0
+appVersion: "3.0.0"

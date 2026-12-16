@@ -1,0 +1,24 @@
+{
+  "os": "Windows-11-10.0.22621-SP0",
+  "python": "3.12.16",
+  "gpu": "Intel(R) Iris(R) Xe Graphics",
+  "cuda": false,
+  "docker": "not installed/on PATH",
+  "wsl": "executable present; no usable Linux distribution verified",
+  "pretrained_qwen": "BLOCKED: disk insufficient for 988 MB safetensors + reserve",
+  "fixture": "random Qwen2, vocab 20, hidden size 32, 2 layers; no pretrained knowledge",
+  "packages": {
+    "fastapi": "0.168.0",
+    "starlette": "1.10.0",
+    "pydantic": "2.11.4",
+    "sqlalchemy": "2.0.40",
+    "torch": "2.6.0",
+    "transformers": "4.51.3",
+    "peft": "0.15.2",
+    "trl": "0.16.1",
+    "datasets": "3.5.1",
+    "langgraph": "0.4.1",
+    "PyJWT": "2.15.1",
+    "python-multipart": "0.0.31"
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "status": "VERIFIED",
+  "mode": "measured",
+  "results": [
+    {
+      "status": "VERIFIED",
+      "heads": 4,
+      "length": 128,
+      "backend": "manual",
+      "device": "cpu",
+      "forward_s": [
+        0.002939100028015673,
+        0.004326599999330938,
+        0.003584299935027957
+      ],
+      "backward_s": [
+        0.003922699950635433,
+        0.0044216999085620046,
+        0.00454110000282526
+      ],
+      "tokens_per_second": 35391.70519185514,
+      "max_absolute_error": 0.0,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 262144
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 4,
+      "length": 128,
+      "backend": "sdpa",
+      "device": "cpu",
+      "forward_s": [
+        0.004610999953001738,
+        0.003251599962823093,
+        0.002051000017672777
+      ],
+      "backward_s": [
+        0.002995600108988583,
+        0.0042579000582918525,
+        0.0023506999714300036
+      ],
+      "tokens_per_second": 38734.66778727688,
+      "max_absolute_error": 1.1920928955078125e-07,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 262144
+    },
+    {
+      "heads": 4,
+      "length": 128,
+      "backend": "flash",
+      "status": "SKIPPED",
+      "reason": "CUDA FlashAttention required"
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 4,
+      "length": 256,
+      "backend": "manual",
+      "device": "cpu",
+      "forward_s": [
+        0.006300100008957088,
+        0.008781200041994452,
+        0.007279700017534196
+      ],
+      "backward_s": [
+        0.013624600018374622,
+        0.009441299946047366,
+        0.010713999974541366
+      ],
+      "tokens_per_second": 34345.51217064632,
+      "max_absolute_error": 0.0,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 1048576
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 4,
+      "length": 256,
+      "backend": "sdpa",
+      "device": "cpu",
+      "forward_s": [
+        0.005846399930305779,
+        0.0040963999927043915,
+        0.005945600103586912
+      ],
+      "backward_s": [
+        0.006006999989040196,
+        0.0061308000003919005,
+        0.003993499907664955
+      ],
+      "tokens_per_second": 48337.15155172156,
+      "max_absolute_error": 1.1920928955078125e-07,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 1048576
+    },
+    {
+      "heads": 4,
+      "length": 256,
+      "backend": "flash",
+      "status": "SKIPPED",
+      "reason": "CUDA FlashAttention required"
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 4,
+      "length": 512,
+      "backend": "manual",
+      "device": "cpu",
+      "forward_s": [
+        0.020026299986056983,
+        0.01579959993250668,
+        0.020652799983508885
+      ],
+      "backward_s": [
+        0.037981399917043746,
+        0.03591530001722276,
+        0.03362700005527586
+      ],
+      "tokens_per_second": 27196.09344165578,
+      "max_absolute_error": 0.0,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 4194304
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 4,
+      "length": 512,
+      "backend": "sdpa",
+      "device": "cpu",
+      "forward_s": [
+        0.011491999961435795,
+        0.0166682000271976,
+        0.010256499983370304
+      ],
+      "backward_s": [
+        0.013651199988089502,
+        0.007661900017410517,
+        0.01752999995369464
+      ],
+      "tokens_per_second": 39982.611757890845,
+      "max_absolute_error": 7.450580596923828e-08,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 4194304
+    },
+    {
+      "heads": 4,
+      "length": 512,
+      "backend": "flash",
+      "status": "SKIPPED",
+      "reason": "CUDA FlashAttention required"
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 2,
+      "length": 128,
+      "backend": "manual",
+      "device": "cpu",
+      "forward_s": [
+        0.004334900062531233,
+        0.0025174999609589577,
+        0.005247200024314225
+      ],
+      "backward_s": [
+        0.0034070999827235937,
+        0.005227799993008375,
+        0.004763999953866005
+      ],
+      "tokens_per_second": 31736.58620804415,
+      "max_absolute_error": 0.0,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 262144
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 2,
+      "length": 128,
+      "backend": "sdpa",
+      "device": "cpu",
+      "forward_s": [
+        0.004729899927042425,
+        0.004572800011374056,
+        0.003999700071290135
+      ],
+      "backward_s": [
+        0.0040089000249281526,
+        0.0048652999103069305,
+        0.0029374000150710344
+      ],
+      "tokens_per_second": 28866.971352522803,
+      "max_absolute_error": 1.4901161193847656e-07,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 262144
+    },
+    {
+      "heads": 2,
+      "length": 128,
+      "backend": "flash",
+      "status": "SKIPPED",
+      "reason": "CUDA FlashAttention required"
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 2,
+      "length": 256,
+      "backend": "manual",
+      "device": "cpu",
+      "forward_s": [
+        0.007437699940055609,
+        0.007099500042386353,
+        0.007145700044929981
+      ],
+      "backward_s": [
+        0.009312800015322864,
+        0.014938500011339784,
+        0.009471000055782497
+      ],
+      "tokens_per_second": 35419.61633501498,
+      "max_absolute_error": 0.0,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 1048576
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 2,
+      "length": 256,
+      "backend": "sdpa",
+      "device": "cpu",
+      "forward_s": [
+        0.0033193000126630068,
+        0.0058750000316649675,
+        0.005708000040613115
+      ],
+      "backward_s": [
+        0.00589969998691231,
+        0.005638299975544214,
+        0.00825099996291101
+      ],
+      "tokens_per_second": 51535.66869694639,
+      "max_absolute_error": 1.1920928955078125e-07,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 1048576
+    },
+    {
+      "heads": 2,
+      "length": 256,
+      "backend": "flash",
+      "status": "SKIPPED",
+      "reason": "CUDA FlashAttention required"
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 2,
+      "length": 512,
+      "backend": "manual",
+      "device": "cpu",
+      "forward_s": [
+        0.01591259997803718,
+        0.0227559000486508,
+        0.02053670003078878
+      ],
+      "backward_s": [
+        0.026699000038206577,
+        0.027819499955512583,
+        0.042864799965173006
+      ],
+      "tokens_per_second": 25943.667085135126,
+      "max_absolute_error": 0.0,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 4194304
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 2,
+      "length": 512,
+      "backend": "sdpa",
+      "device": "cpu",
+      "forward_s": [
+        0.01380860002245754,
+        0.014698000042699277,
+        0.015243700006976724
+      ],
+      "backward_s": [
+        0.010794700006954372,
+        0.012346999952569604,
+        0.01828580000437796
+      ],
+      "tokens_per_second": 35108.33062784739,
+      "max_absolute_error": 1.1920928955078125e-07,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 4194304
+    },
+    {
+      "heads": 2,
+      "length": 512,
+      "backend": "flash",
+      "status": "SKIPPED",
+      "reason": "CUDA FlashAttention required"
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 1,
+      "length": 128,
+      "backend": "manual",
+      "device": "cpu",
+      "forward_s": [
+        0.004196399939246476,
+        0.004412500071339309,
+        0.003986299969255924
+      ],
+      "backward_s": [
+        0.005142000038176775,
+        0.006253600004129112,
+        0.006250199978239834
+      ],
+      "tokens_per_second": 30487.80492684372,
+      "max_absolute_error": 0.0,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 262144
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 1,
+      "length": 128,
+      "backend": "sdpa",
+      "device": "cpu",
+      "forward_s": [
+        0.0037894999841228127,
+        0.004179100040346384,
+        0.002696000039577484
+      ],
+      "backward_s": [
+        0.003951999940909445,
+        0.005111000034958124,
+        0.002794699976220727
+      ],
+      "tokens_per_second": 36006.976135426805,
+      "max_absolute_error": 8.940696716308594e-08,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 262144
+    },
+    {
+      "heads": 1,
+      "length": 128,
+      "backend": "flash",
+      "status": "SKIPPED",
+      "reason": "CUDA FlashAttention required"
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 1,
+      "length": 256,
+      "backend": "manual",
+      "device": "cpu",
+      "forward_s": [
+        0.005124899907968938,
+        0.006210400024428964,
+        0.00617260008584708
+      ],
+      "backward_s": [
+        0.01153580006211996,
+        0.011666900012642145,
+        0.008049699943512678
+      ],
+      "tokens_per_second": 43865.911914031225,
+      "max_absolute_error": 0.0,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 1048576
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 1,
+      "length": 256,
+      "backend": "sdpa",
+      "device": "cpu",
+      "forward_s": [
+        0.004107099957764149,
+        0.003993700025603175,
+        0.005437599960714579
+      ],
+      "backward_s": [
+        0.004500900045968592,
+        0.006981499958783388,
+        0.006278099957853556
+      ],
+      "tokens_per_second": 56727.530813988036,
+      "max_absolute_error": 1.341104507446289e-07,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 1048576
+    },
+    {
+      "heads": 1,
+      "length": 256,
+      "backend": "flash",
+      "status": "SKIPPED",
+      "reason": "CUDA FlashAttention required"
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 1,
+      "length": 512,
+      "backend": "manual",
+      "device": "cpu",
+      "forward_s": [
+        0.018263099947944283,
+        0.021682300022803247,
+        0.03084550006315112
+      ],
+      "backward_s": [
+        0.029064200003631413,
+        0.029745699954219162,
+        0.035904299933463335
+      ],
+      "tokens_per_second": 21697.704073044373,
+      "max_absolute_error": 0.0,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 4194304
+    },
+    {
+      "status": "VERIFIED",
+      "heads": 1,
+      "length": 512,
+      "backend": "sdpa",
+      "device": "cpu",
+      "forward_s": [
+        0.01233880000654608,
+        0.01542800001334399,
+        0.008336200029589236
+      ],
+      "backward_s": [
+        0.013747500022873282,
+        0.01823249994777143,
+        0.0124837999464944
+      ],
+      "tokens_per_second": 42544.94080533213,
+      "max_absolute_error": 8.940696716308594e-08,
+      "peak_allocated_bytes": null,
+      "dense_attention_matrix_bytes_estimate": 4194304
+    },
+    {
+      "heads": 1,
+      "length": 512,
+      "backend": "flash",
+      "status": "SKIPPED",
+      "reason": "CUDA FlashAttention required"
+    }
+  ],
+  "comparison": "same weights within each head configuration; different head counts are different models",
+  "cpu_peak_memory": "not measured; matrix byte count is an estimate"
+}

@@ -1,0 +1,844 @@
+{
+  "commit": "5ec1f7f1308bd1370f573b94ada2d04d248b8a04",
+  "files": 206,
+  "symbols": 782,
+  "tables": [
+    {
+      "name": "hardware_profiles",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "optimization_jobs",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "optimization_trials",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "serving_snapshots",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "kv_cache_metrics",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "routing_policies",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "routing_decisions",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "distillation_jobs",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "preference_datasets",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "reward_metrics",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "distributed_workers",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "profiler_runs",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "profiler_operators",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "deployment_strategies",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "deployment_events",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "request_traces",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "inference_costs",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "system_incidents",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "incident_analysis",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "research_experiments",
+      "file": "backend/app/models/advanced.py"
+    },
+    {
+      "name": "models",
+      "file": "backend/app/models/entities.py"
+    },
+    {
+      "name": "model_versions",
+      "file": "backend/app/models/entities.py"
+    },
+    {
+      "name": "model_deployments",
+      "file": "backend/app/models/entities.py"
+    },
+    {
+      "name": "jobs",
+      "file": "backend/app/models/entities.py"
+    },
+    {
+      "name": "documents",
+      "file": "backend/app/models/entities.py"
+    },
+    {
+      "name": "document_chunks",
+      "file": "backend/app/models/entities.py"
+    },
+    {
+      "name": "datasets",
+      "file": "backend/app/models/entities.py"
+    },
+    {
+      "name": "audit_logs",
+      "file": "backend/app/models/entities.py"
+    },
+    {
+      "name": "custom_model_configs",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "transformer_experiments",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "attention_benchmarks",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "gpu_reservations",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "scheduler_jobs",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "scheduler_events",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "batching_metrics",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "kernel_benchmarks",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "adapter_versions",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "prompt_templates",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "prompt_versions",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "golden_datasets",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "golden_test_cases",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "regression_runs",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "regression_results",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "drift_baselines",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "drift_observations",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "user_feedback",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "feedback_reviews",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "retraining_pipelines",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "retraining_executions",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "multimodal_documents",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "transcription_sessions",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "extraction_results",
+      "file": "backend/app/models/v3.py"
+    },
+    {
+      "name": "inference_engines",
+      "file": "backend/app/models/v4.py"
+    },
+    {
+      "name": "engine_requests",
+      "file": "backend/app/models/v4.py"
+    },
+    {
+      "name": "engine_metrics",
+      "file": "backend/app/models/v4.py"
+    },
+    {
+      "name": "token_events",
+      "file": "backend/app/models/v4.py"
+    }
+  ],
+  "parse_errors": [],
+  "findings": [
+    {
+      "file": "agents/workflow.py",
+      "line": 44,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "status = \"SKIPPED\""
+    },
+    {
+      "file": "backend/app/api/multimodal_v3.py",
+      "line": 78,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "\"status\": \"BLOCKED\","
+    },
+    {
+      "file": "backend/app/api/regression_v3.py",
+      "line": 75,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "job.status, job.error = \"BLOCKED\", \"Queue unavailable\""
+    },
+    {
+      "file": "backend/app/api/v3.py",
+      "line": 133,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "job.status, job.error = \"BLOCKED\", \"Queue unavailable\""
+    },
+    {
+      "file": "backend/app/services/gpu.py",
+      "line": 29,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "return {\"status\": \"SKIPPED\", \"devices\": [], \"reason\": type(exc).__name__, \"kv_cache\": None}"
+    },
+    {
+      "file": "backend/app/services/job_queue.py",
+      "line": 35,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "row.status = \"BLOCKED\""
+    },
+    {
+      "file": "backend/app/services/v3_jobs.py",
+      "line": 42,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "row.summary = {\"status\": \"BLOCKED\", \"reason\": \"Load model in the executing worker first\"}"
+    },
+    {
+      "file": "backend/app/workers/tasks.py",
+      "line": 70,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "result = {\"status\": \"SKIPPED\", \"reason\": \"Ground truth required\"}"
+    },
+    {
+      "file": "frontend/src/AdvancedPanel.tsx",
+      "line": 13,
+      "categories": [
+        "미완료"
+      ],
+      "snippet": "'Model Router':{description:'등록 모델의 검증 지표·ACL·메모리·상태를 기준으로 로컬 후보를 선택합니다. 현재 선택 정책만 검증하며 생성 경로 자동 전환은 미완료입니다.',mode:'정책 결정 · 외부 전송 비활성',endpoint:'/router/decide',method:'POST',input"
+    },
+    {
+      "file": "frontend/src/AdvancedPanel.tsx",
+      "line": 36,
+      "categories": [
+        "SKIPPED",
+        "BLOCKED"
+      ],
+      "snippet": "return <><section className=\"panel form\"><div className=\"panel-head\"><h2>{page}</h2><span className=\"badge\">V2 ENGINEERING LAB</span></div><p>{spec.description}</p><div className=\""
+    },
+    {
+      "file": "frontend/src/main.tsx",
+      "line": 40,
+      "categories": [
+        "미구현"
+      ],
+      "snippet": "{page==='Model Registry'&&<><section className=\"panel form\"><h2>공개 모델 등록</h2><div className=\"inline\"><label>표시 이름<input value={repoName} onChange={e=>setRepoName(e.target.value)}/>"
+    },
+    {
+      "file": "frontend/src/main.tsx",
+      "line": 41,
+      "categories": [
+        "미완료"
+      ],
+      "snippet": "{page==='Fine-tuning Studio'&&<><div className=\"studio\"><section className=\"panel form\"><h2>데이터 및 학습 설정</h2><label className=\"upload\"><Upload/>합성 JSONL 업로드<input aria-label=\"데이터셋 업"
+    },
+    {
+      "file": "frontend/src/main.tsx",
+      "line": 42,
+      "categories": [
+        "미완료",
+        "SKIPPED"
+      ],
+      "snippet": "{page==='GPU Monitor'&&<section className=\"panel form\"><h2>실제 GPU 상태</h2>{gpu?.devices?.length?table(gpu.devices,['index','name','utilization','used_bytes','total_bytes','temperatu"
+    },
+    {
+      "file": "frontend/src/main.tsx",
+      "line": 45,
+      "categories": [
+        "미완료"
+      ],
+      "snippet": "{page==='Agent Workflow'&&<><section className=\"panel form\"><h2>근거 검토 워크플로</h2><p>8개 노드의 결정적 근거 검토 경로입니다. LLM 역할 분담과 자동 보고서 출력은 미완료입니다.</p><textarea aria-label=\"에이전트 요청\" rows={3} v"
+    },
+    {
+      "file": "frontend/src/main.tsx",
+      "line": 48,
+      "categories": [
+        "미완료"
+      ],
+      "snippet": "{page==='Settings'&&<section className=\"panel form\"><h2>로컬 연결</h2><label>API Key<input type=\"password\" value={key} onChange={e=>setKey(e.target.value)}/></label><p>메모리에만 보관됩니다. 새로고"
+    },
+    {
+      "file": "frontend/src/V3Panel.tsx",
+      "line": 15,
+      "categories": [
+        "미완료"
+      ],
+      "snippet": "'Dynamic Batching':'실제 Mini Transformer의 패딩·길이별 배칭, 요청 순서, 제한 큐, 개별 타임아웃은 Python 모듈과 테스트로 구현했습니다. 토큰 스트리밍 통합과 vLLM 성능 비교는 미완료입니다.',"
+    },
+    {
+      "file": "frontend/src/V3Panel.tsx",
+      "line": 17,
+      "categories": [
+        "미완료"
+      ],
+      "snippet": "'Multi-LoRA':'Mini Transformer Q/V에 요청별 LoRA를 적용하며 base 가중치를 변경하지 않습니다. CPU 동시 요청 격리 테스트가 있으며 GPU 어댑터 메모리 실측은 미완료입니다.',"
+    },
+    {
+      "file": "frontend/src/V3Panel.tsx",
+      "line": 21,
+      "categories": [
+        "미완료"
+      ],
+      "snippet": "'Voice AI':'실시간 마이크 입력 통합은 미완료입니다. 녹음과 외부 전송은 기본 비활성입니다.',"
+    },
+    {
+      "file": "frontend/src/V3Panel.tsx",
+      "line": 24,
+      "categories": [
+        "미구현"
+      ],
+      "snippet": "'Reports':'측정 결과와 목표·시뮬레이션·미구현 상태를 별도로 기록합니다. V3_TEST_REPORT와 V3_PERFORMANCE_REPORT를 확인하세요.'"
+    },
+    {
+      "file": "kernels/benchmark.py",
+      "line": 40,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "\"triton\": {\"status\": \"SKIPPED\", \"reason\": \"CUDA/Triton unavailable\"}"
+    },
+    {
+      "file": "llm/cli.py",
+      "line": 48,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "\"status\": \"BLOCKED\","
+    },
+    {
+      "file": "llm/cli.py",
+      "line": 59,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "\"status\": \"BLOCKED\","
+    },
+    {
+      "file": "llm/cli.py",
+      "line": 75,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "checks[\"database\"] = {\"status\": \"BLOCKED\", \"reason\": type(exc).__name__}"
+    },
+    {
+      "file": "llm/benchmark/runner.py",
+      "line": 27,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "return {\"status\": \"SKIPPED\", \"reason\": \"No model loaded\"}"
+    },
+    {
+      "file": "llm/benchmark/runner.py",
+      "line": 29,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "return {\"status\": \"SKIPPED\", \"reason\": \"CPU engine supports one active generation\"}"
+    },
+    {
+      "file": "llm/custom_model/attention_lab.py",
+      "line": 17,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "return {\"status\": \"SKIPPED\", \"reason\": \"CUDA unavailable\", \"results\": []}"
+    },
+    {
+      "file": "llm/custom_model/attention_lab.py",
+      "line": 33,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "\"status\": \"SKIPPED\","
+    },
+    {
+      "file": "llm/custom_model/attention_lab.py",
+      "line": 100,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "\"status\": \"SKIPPED\","
+    },
+    {
+      "file": "llm/evaluation/metrics.py",
+      "line": 31,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "return {\"status\": \"SKIPPED\", \"reason\": \"Ground truth required\"}"
+    },
+    {
+      "file": "llm/evaluation/regression.py",
+      "line": 99,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "\"promotion\": \"AWAITING_HUMAN_REVIEW\" if all(gates.values()) else \"BLOCKED\","
+    },
+    {
+      "file": "llm/optimization/auto_tuner.py",
+      "line": 23,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "\"status\": \"SKIPPED\","
+    },
+    {
+      "file": "llm/optimization/config_optimizer.py",
+      "line": 40,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "return {\"status\": \"BLOCKED\", \"flags\": [], \"source\": source}"
+    },
+    {
+      "file": "llm/optimization/gpu_trial.py",
+      "line": 15,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "return {\"status\": \"SKIPPED\", \"reason\": \"Isolated vLLM executor requires Linux\"}"
+    },
+    {
+      "file": "llm/optimization/hardware_detector.py",
+      "line": 59,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "return {\"status\": \"BLOCKED\", \"reason\": \"vLLM not installed; installed source cannot be inspected\"}"
+    },
+    {
+      "file": "llm/optimization/model_profile.py",
+      "line": 23,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "\"status\": \"SKIPPED\","
+    },
+    {
+      "file": "llm/optimization/recommendation.py",
+      "line": 7,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "\"status\": \"SKIPPED\","
+    },
+    {
+      "file": "llm/quantization/quantize.py",
+      "line": 12,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "return {\"status\": \"SKIPPED\", \"reason\": \"CUDA required for BitsAndBytes profile\"}"
+    },
+    {
+      "file": "llm/serving/deployment.py",
+      "line": 30,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "\"status\": \"BLOCKED\","
+    },
+    {
+      "file": "llm/serving/deployment.py",
+      "line": 52,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "\"status\": \"VERIFIED\" if not reasons else \"BLOCKED\","
+    },
+    {
+      "file": "llm/serving/inspector.py",
+      "line": 29,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "\"status\": \"SKIPPED\","
+    },
+    {
+      "file": "llm/serving/router.py",
+      "line": 60,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "\"status\": \"BLOCKED\","
+    },
+    {
+      "file": "llm/serving/router.py",
+      "line": 107,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "\"status\": \"BLOCKED\","
+    },
+    {
+      "file": "llm/serving/speculative.py",
+      "line": 13,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "\"status\": \"IMPLEMENTED\" if not reasons else \"SKIPPED\","
+    },
+    {
+      "file": "llm/training/distributed.py",
+      "line": 32,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "\"status\": \"SKIPPED\" if reasons else \"IMPLEMENTED\","
+    },
+    {
+      "file": "llm/training/distributed_launcher.py",
+      "line": 19,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "return {\"status\": \"SKIPPED\", \"reason\": \"Distributed execution profile requires Linux/CUDA\"}"
+    },
+    {
+      "file": "llm/training/distributed_launcher.py",
+      "line": 22,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "\"status\": \"SKIPPED\","
+    },
+    {
+      "file": "llm/training/train.py",
+      "line": 15,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "return {\"status\": \"SKIPPED\", \"reason\": \"QLoRA requires CUDA in this profile\"}"
+    },
+    {
+      "file": "multimodal/audio/__init__.py",
+      "line": 13,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "return {\"status\": \"BLOCKED\", \"reason\": \"Provide an existing local faster-whisper model directory\"}"
+    },
+    {
+      "file": "multimodal/audio/__init__.py",
+      "line": 15,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "return {\"status\": \"BLOCKED\", \"reason\": \"Install optional faster-whisper dependency\"}"
+    },
+    {
+      "file": "multimodal/document/__init__.py",
+      "line": 21,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "return DocumentExtraction(status=\"BLOCKED\", engine=\"pypdf_local\", reason=\"Install optional pypdf\")"
+    },
+    {
+      "file": "multimodal/document/__init__.py",
+      "line": 30,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "status=\"BLOCKED\","
+    },
+    {
+      "file": "multimodal/ocr/__init__.py",
+      "line": 13,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "status=\"BLOCKED\", engine=\"tesseract_local\", reason=\"Install local Tesseract and language data\""
+    },
+    {
+      "file": "multimodal/vision/__init__.py",
+      "line": 3,
+      "categories": [
+        "NOT_IMPLEMENTED"
+      ],
+      "snippet": "\"vlm\": {\"status\": \"NOT_IMPLEMENTED\", \"reason\": \"No approved cached vision model adapter\"},"
+    },
+    {
+      "file": "scripts/check_compose.py",
+      "line": 29,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "\"docker_engine_config_validation\": \"BLOCKED\""
+    },
+    {
+      "file": "scripts/environment.py",
+      "line": 9,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "result[name] = {\"path\": path, \"status\": \"available\" if path else \"BLOCKED\"}"
+    },
+    {
+      "file": "scripts/project_audit.py",
+      "line": 33,
+      "categories": [
+        "TODO",
+        "FIXME",
+        "NOT_IMPLEMENTED",
+        "미완료",
+        "미구현",
+        "SKIPPED",
+        "BLOCKED",
+        "MockTransport"
+      ],
+      "snippet": "categories = [word for word in (\"TODO\", \"FIXME\", \"NOT_IMPLEMENTED\", \"미완료\", \"미구현\", \"SKIPPED\", \"BLOCKED\", \"MockTransport\") if word in line]"
+    },
+    {
+      "file": "scripts/v3_cpu_verification.py",
+      "line": 54,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "\"vllm\": {\"status\": \"SKIPPED\", \"reason\": \"No installed GPU vLLM runtime\"},"
+    },
+    {
+      "file": "scripts/verify_pretrained_cpu.py",
+      "line": 56,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "result = {\"status\": \"BLOCKED\", \"reason\": type(exc).__name__, \"detail\": str(exc)[:1000]}"
+    },
+    {
+      "file": "tests/test_agents.py",
+      "line": 12,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "assert result[\"trace\"][-1][\"status\"] == \"SKIPPED\""
+    },
+    {
+      "file": "tests/test_metrics.py",
+      "line": 31,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "assert retrieval([], set(), 3)[\"status\"] == \"SKIPPED\""
+    },
+    {
+      "file": "tests/test_metrics.py",
+      "line": 62,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "assert gpu_status()[\"status\"] in (\"VERIFIED\", \"SKIPPED\")"
+    },
+    {
+      "file": "tests/test_v2_api.py",
+      "line": 63,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "assert client.get(\"/api/v2/serving/inspector\", headers=HEADERS).json()[\"status\"] == \"SKIPPED\""
+    },
+    {
+      "file": "tests/test_v2_api.py",
+      "line": 66,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "== \"BLOCKED\""
+    },
+    {
+      "file": "tests/test_v2_migration_cli.py",
+      "line": 38,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "source.write_text('{\"status\":\"SKIPPED\"}')"
+    },
+    {
+      "file": "tests/test_v2_migration_cli.py",
+      "line": 41,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "assert result.exit_code == 0 and \"SKIPPED\" in output.read_text()"
+    },
+    {
+      "file": "tests/test_v2_policies.py",
+      "line": 92,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "== \"BLOCKED\""
+    },
+    {
+      "file": "tests/test_v2_policies.py",
+      "line": 141,
+      "categories": [
+        "SKIPPED"
+      ],
+      "snippet": "validate_plan(DistributedPlan(world_size=2, gpu_ids=[0, 1]), {\"devices\": []})[\"status\"] == \"SKIPPED\""
+    },
+    {
+      "file": "tests/v3/test_multimodal.py",
+      "line": 22,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "assert transcribe(np.zeros(160), None)[\"status\"] == \"BLOCKED\""
+    },
+    {
+      "file": "tests/v3/test_quality_api.py",
+      "line": 64,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "assert ws.receive_json()[\"status\"] == \"BLOCKED\""
+    },
+    {
+      "file": "tests/v3/test_regression.py",
+      "line": 15,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "assert report[\"promotion\"] == \"BLOCKED\""
+    },
+    {
+      "file": "tests/v3/test_retraining.py",
+      "line": 31,
+      "categories": [
+        "BLOCKED"
+      ],
+      "snippet": "assert result[\"candidate_status\"] == \"BLOCKED\""
+    },
+    {
+      "file": "tests/v3/test_sdk.py",
+      "line": 16,
+      "categories": [
+        "MockTransport"
+      ],
+      "snippet": "with ForgeClient(\"test-api-key\", transport=httpx.MockTransport(dispatch)) as sdk:"
+    },
+    {
+      "file": "tests/v3/test_sdk.py",
+      "line": 19,
+      "categories": [
+        "MockTransport"
+      ],
+      "snippet": "with ForgeClient(\"invalid\", transport=httpx.MockTransport(dispatch), retries=0) as sdk:"
+    },
+    {
+      "file": "tests/v3/test_sdk.py",
+      "line": 36,
+      "categories": [
+        "MockTransport"
+      ],
+      "snippet": "async with AsyncForgeClient(\"key\", transport=httpx.MockTransport(sse)) as sdk:"
+    },
+    {
+      "file": "tests/v3/test_sdk.py",
+      "line": 55,
+      "categories": [
+        "MockTransport"
+      ],
+      "snippet": "with ForgeClient(\"key\", retries=2, transport=httpx.MockTransport(handler)) as sdk:"
+    }
+  ],
+  "limitations": "Static matching cannot establish dead code, runtime reachability or correctness. Test mocks are protocol fixtures, not claimed inference results."
+}

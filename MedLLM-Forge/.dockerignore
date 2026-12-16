@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+!.env.example
+.venv
+node_modules
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/.mypy_cache
+artifacts
+**/test-results
+*.egg-info
+frontend/dist
+*.log

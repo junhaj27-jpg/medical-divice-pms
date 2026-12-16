@@ -1,0 +1,5 @@
+{
+  "status": "BLOCKED",
+  "mode": "real_pretrained_cpu_attempt",
+  "reason": "Model weight transfer remained at zero bytes during the verification window; attempt interrupted. No pretrained inference or benchmark result was produced."
+}

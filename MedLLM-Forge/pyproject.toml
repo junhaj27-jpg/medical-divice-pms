@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+testpaths = ["backend/tests", "tests"]
+pythonpath = ["."]
+markers = ["online: downloads external models", "gpu: requires CUDA"]
+[tool.ruff]
+extend-exclude = ["research/open_source/upstream", "research/open_source/patches"]
+line-length = 110
+target-version = "py311"
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

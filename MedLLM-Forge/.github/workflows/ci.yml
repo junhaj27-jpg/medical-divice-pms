@@ -1,0 +1,40 @@
+name: checks
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -r requirements-dev.txt
+      - run: pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -e sdk/python
+      - run: ruff check .
+      - run: pytest -m 'not online and not gpu'
+      - run: python -m scripts.check_v4_ci
+      - run: mypy llm/evaluation/metrics.py --ignore-missing-imports --check-untyped-defs
+      - run: pip install pip-audit && pip-audit -r requirements-v4.txt
+      - run: python scripts/check_compose.py
+      - run: docker compose config --quiet
+        env:
+          FORGE_API_KEY: ci-validation-only
+          JWT_SECRET: ci-validation-only-not-a-production-secret
+          GRAFANA_PASSWORD: ci-validation-only
+      - run: docker build -f backend/Dockerfile .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cpu-inference-evidence
+          path: artifacts/v4/ci-cpu-smoke.json
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - run: npm ci && npm run build && npm test
+        working-directory: frontend
+      - run: npx playwright install --with-deps chromium && npm run test:e2e
+        working-directory: frontend
+      - run: npm audit --audit-level=high
+        working-directory: frontend

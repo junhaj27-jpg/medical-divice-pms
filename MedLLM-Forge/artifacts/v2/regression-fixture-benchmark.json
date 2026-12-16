@@ -1,0 +1,51 @@
+{
+  "status": "VERIFIED",
+  "samples": [
+    {
+      "latency_s": 0.07501790003152564,
+      "ttft_s": 0.05607990000862628,
+      "output": "report input report input",
+      "output_tokens": 4
+    },
+    {
+      "latency_s": 0.07290500000817701,
+      "ttft_s": 0.05646570003591478,
+      "output": "report input report input",
+      "output_tokens": 4
+    },
+    {
+      "latency_s": 0.05611389997648075,
+      "ttft_s": 0.04258109995862469,
+      "output": "report input report input",
+      "output_tokens": 4
+    }
+  ],
+  "errors": 0,
+  "error_rate": 0.0,
+  "p50_s": 0.07290500000817701,
+  "p90_s": 0.07459532002685591,
+  "p95_s": 0.07480661002919078,
+  "p99_s": 0.07497564203105866,
+  "mean_s": 0.06801226667206113,
+  "variance_s2": 0.00010729443414403899,
+  "requests_per_second": 14.583842755970803,
+  "tokens_per_second": 58.33537102388321,
+  "itl_s": null,
+  "tpot_s": null,
+  "environment": {
+    "platform": "Windows-11-10.0.22621-SP0",
+    "python": "3.12.16",
+    "versions": {
+      "fastapi": "0.168.0",
+      "httpx": "0.28.1"
+    }
+  },
+  "config": {
+    "concurrency": 1,
+    "repeats": 3,
+    "max_tokens": 8,
+    "prompt": "CAPA report"
+  },
+  "warmup_requests": 1,
+  "fixture_notice": "Randomly initialized tiny Qwen2; performance does not represent Qwen2.5-0.5B or medical competence"
+}

@@ -1,0 +1,5 @@
+{
+  "status": "BLOCKED",
+  "error": "OSError",
+  "detail": "Can't load the model for 'Qwen/Qwen2.5-0.5B-Instruct'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure 'Qwen/Qwen2.5-0.5B-Instruct' is the correct path to a directory containing a file named pytorch_model.bin, tf_model.h5, model.ckpt or flax_model.msgpack."
+}
