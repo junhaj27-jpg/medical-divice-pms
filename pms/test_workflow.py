@@ -6,6 +6,7 @@ import uuid
 import shutil
 from datetime import timedelta
 from pathlib import Path
+from unittest import skipUnless
 from unittest.mock import patch
 from django.conf import settings
 from django.core.exceptions import PermissionDenied, ValidationError
@@ -178,6 +179,7 @@ class WorkflowTests(Base):
             from .workflow_forms import TaskForm
             form=TaskForm({'complaint':self.c.pk,'assignee':self.staff.pk,'title':'시간','priority':'NORMAL','status':'WAITING','due_at':'2026-11-01T01:30'})
             self.assertFalse(form.is_valid())  # ambiguous DST wall clock must not be silently chosen
+    @skipUnless(connection.vendor=='sqlite','Patches NAME with a SQLite file; pg_dump would take the path as a database name')
     def test_backup_restore_hashes_and_no_live_overwrite(self):
         import sqlite3,zipfile,json
         from django.core.management.base import CommandError
